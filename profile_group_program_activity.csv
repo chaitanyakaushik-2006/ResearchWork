@@ -1,0 +1,46 @@
+﻿profile_id,profile_name,program,alert_rows
+S07,APT41,mscorsvw.exe,570
+S07,APT41,splunkd.exe,230
+S07,APT41,sedlauncher.exe,135
+S07,APT41,cmd.exe,54
+S07,APT41,mousocoreworker.exe,54
+S07,APT41,msmpeng.exe,54
+S07,APT41,updateplatform.amd64fre.exe,40
+S07,APT41,svchost.exe,39
+S07,APT41,powershell.exe,34
+S07,APT41,csc.exe,28
+S07,APT41,wuauclt.exe,20
+S07,APT41,msiexec.exe,8
+S07,APT41,chrome.exe,3
+S07,APT41,taskhostw.exe,3
+S07,APT41,mpcmdrun.exe,2
+S07,APT41,mpsigstub.exe,2
+S07,APT41,mrt.exe,2
+S07,APT41,services.exe,2
+S07,APT41,setup.exe,2
+S07,APT41,setuphost.exe,1
+S07,APT41,windows-kb890830-x64-v5.130.exe,1
+S28,Chimera,updateplatform.amd64fre.exe,40
+S28,Chimera,spoolsv.exe,28
+S28,Chimera,mousocoreworker.exe,20
+S28,Chimera,wuauclt.exe,14
+S28,Chimera,ngen.exe,12
+S28,Chimera,svchost.exe,7
+S28,Chimera,taskhostw.exe,6
+S28,Chimera,sppsvc.exe,4
+S28,Chimera,microsoftedgeupdate.exe,2
+S28,Chimera,msiexec.exe,2
+S28,Chimera,netsh.exe,2
+S28,Chimera,rundll32.exe,1
+S35,Volt Typhoon,services.exe,2416
+S35,Volt Typhoon,svchost.exe,91
+S35,Volt Typhoon,winlogon.exe,54
+S35,Volt Typhoon,wmic.exe,40
+S35,Volt Typhoon,cscript.exe,4
+S35,Volt Typhoon,wscript.exe,3
+S35,Volt Typhoon,net.exe,1
+S35,Volt Typhoon,whoami.exe,1
+S36,Threat Group-3390,system,186
+S36,Threat Group-3390,svchost.exe,98
+S36,Threat Group-3390,powershell.exe,89
+S36,Threat Group-3390,cmd.exe,1

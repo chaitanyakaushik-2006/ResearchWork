@@ -1,0 +1,37 @@
+﻿profile_id,profile_name,all_assigned_alerts,stronger_category_alerts,unique_match_alerts,event_types,selected
+S01,admin@338,0,0,0,0,False
+S02,APT 30,0,0,0,0,False
+S03,APT1,0,0,0,0,False
+S04,APT12,0,0,0,0,False
+S05,APT19,56,0,0,0,False
+S06,APT3,108,0,0,0,False
+S07,APT41,29510,1299,71,7,True
+S08,Aquatic Panda,248,0,0,0,False
+S09,Axiom,0,0,0,0,False
+S10,BlackTech,0,0,0,0,False
+S11,Cinnamon Tempest,46,46,0,1,False
+S12,Elderwood,0,0,0,0,False
+S13,IndigoZebra,0,0,0,0,False
+S14,Leviathan,0,0,0,0,False
+S15,LuminousMoth,1497,0,0,0,False
+S16,menuPass,809,0,0,0,False
+S17,Mofang,0,0,0,0,False
+S18,Naikon,285,0,0,0,False
+S19,PittyTiger,0,0,0,0,False
+S20,Putter Panda,0,0,0,0,False
+S21,Suckfly,3,0,0,0,False
+S22,TA459,0,0,0,0,False
+S23,Tonto Team,0,0,0,0,False
+S24,Deep Panda,0,0,0,0,False
+S25,GALLIUM,682,9,0,1,False
+S26,Ke3chang,91,0,0,0,False
+S27,APT 5,0,0,0,0,False
+S28,Chimera,6965,178,25,10,True
+S29,Earth Lusca,0,0,0,0,False
+S30,Winnti Group,0,0,0,0,False
+S31,ZIRCONIUM,0,0,0,0,False
+S32,Mustang Panda,370,8,0,1,False
+S33,BRONZE BUTLER,1875,0,0,0,False
+S34,Rocke,28163,1570,44,1,False
+S35,Volt Typhoon,10582,2618,26,4,True
+S36,Threat Group-3390,4027,374,48,3,True

@@ -1,0 +1,95 @@
+﻿event_key,event,alert_rows
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,22979
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,20814
+Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,14533
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,5842
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,4112
+Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,3935
+Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,3472
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,2438
+Application Error | Application | 1000,Application Error 1000,2061
+Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,1767
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,947
+MsiInstaller | Application | 1035,MsiInstaller 1035,879
+Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,813
+Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,781
+Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,747
+Service Control Manager | System | 7040,Service Control Manager 7040,735
+Application Hang | Application | 1002,Application Hang 1002,589
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,467
+Service Control Manager | System | 7009,Service Control Manager 7009,241
+Microsoft-Windows-DistributedCOM | System | 10001,Microsoft-Windows-DistributedCOM 10001,230
+Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,227
+Service Control Manager | System | 7000,Service Control Manager 7000,199
+VSS | Application | 8224,VSS 8224,160
+Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,113
+Service Control Manager | System | 7045,Service Control Manager 7045,102
+Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,81
+ESENT | Application | 102,ESENT 102,81
+ESENT | Application | 301,ESENT 301,81
+Microsoft-Windows-Security-Auditing | Security | 4719,Security 4719,78
+ESENT | Application | 326,ESENT 326,76
+Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,76
+Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,74
+Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,70
+Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,70
+Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,66
+ESENT | Application | 302,ESENT 302,59
+ESENT | Application | 300,ESENT 300,58
+Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,57
+Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,56
+Microsoft-Windows-DistributedCOM | System | 10005,Microsoft-Windows-DistributedCOM 10005,43
+Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,41
+Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,31
+Microsoft-Windows-Security-Auditing | Security | 5061,Security 5061,30
+Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,29
+Microsoft-Windows-Security-Auditing | Security | 4738,Security 4738,27
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 8,Sysmon 8,23
+MsiInstaller | Application | 1040,MsiInstaller 1040,19
+Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,17
+MsiInstaller | Application | 11707,MsiInstaller 11707,13
+MsiInstaller | Application | 1033,MsiInstaller 1033,13
+Service Control Manager | System | 7011,Service Control Manager 7011,12
+Microsoft-Windows-MSDTC Client 2 | Application | 4104,Microsoft-Windows-MSDTC Client 2 4104,12
+Microsoft-Windows-WindowsUpdateClient | System | 20,Microsoft-Windows-WindowsUpdateClient 20,10
+Microsoft-Windows-Security-Auditing | Security | 4776,Security 4776,10
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 20,Sysmon 20,8
+Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,7
+Microsoft-Windows-Security-Auditing | Security | 4722,Security 4722,7
+Microsoft-Windows-Eventlog | Security | 1102,Microsoft-Windows-Eventlog 1102,6
+Service Control Manager | System | 7023,Service Control Manager 7023,6
+Microsoft-Windows-PerfNet | Application | 2002,Microsoft-Windows-PerfNet 2002,5
+Service Control Manager | System | 7034,Service Control Manager 7034,5
+Microsoft-Windows-Security-Auditing | Security | 6281,Security 6281,4
+Microsoft-Windows-MSDTC 2 | Application | 4104,Microsoft-Windows-MSDTC 2 4104,3
+Volsnap | System | 36,Volsnap 36,3
+Service Control Manager | System | 7030,Service Control Manager 7030,3
+Microsoft-Windows-WinRM | System | 10142,Microsoft-Windows-WinRM 10142,3
+Service Control Manager | System | 7031,Service Control Manager 7031,3
+Microsoft-Windows-Perflib | Application | 1008,Microsoft-Windows-Perflib 1008,3
+Microsoft-Windows-Search | Application | 1008,Microsoft-Windows-Search 1008,3
+Microsoft-Windows-Search | Application | 1010,Microsoft-Windows-Search 1010,3
+Microsoft-Windows-Security-SPP | Application | 1016,Microsoft-Windows-Security-SPP 1016,3
+Microsoft-Windows-Security-Auditing | Security | 4781,Security 4781,2
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 17,Sysmon 17,2
+Microsoft-Windows-WER-SystemErrorReporting | System | 1001,Microsoft-Windows-WER-SystemErrorReporting 1001,2
+.NET Runtime | Application | 1026,.NET Runtime 1026,2
+Microsoft-Windows-Security-Auditing | Security | 4732,Security 4732,2
+Microsoft-Windows-Security-Auditing | Security | 4728,Security 4728,2
+Microsoft-Windows-Security-Auditing | Security | 4720,Security 4720,2
+Microsoft-Windows-Search | Application | 3100,Microsoft-Windows-Search 3100,1
+Microsoft-Windows-Eventlog | System | 23,Microsoft-Windows-Eventlog 23,1
+.NET Runtime | Application | 1023,.NET Runtime 1023,1
+ESENT | Application | 482,ESENT 482,1
+Microsoft-Windows-Security-Auditing | Security | 4726,Security 4726,1
+Microsoft-Windows-Security-Auditing | Security | 4729,Security 4729,1
+Microsoft-Windows-Security-Auditing | Security | 4733,Security 4733,1
+Microsoft-Windows-Security-Auditing | Security | 5379,Security 5379,1
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 26,Sysmon 26,1
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 2,Sysmon 2,1
+Microsoft-Windows-Security-Auditing | Security | 4672,Security 4672,1
+Microsoft-Windows-Security-Auditing | Security | 4725,Security 4725,1
+Service Control Manager | System | 7024,Service Control Manager 7024,1
+VSS | Application | 8217,VSS 8217,1
+VSS | Application | 8225,VSS 8225,1
+stornvme | System | 11,stornvme 11,1

@@ -1,0 +1,15 @@
+﻿event_key,event,next_event_key,next_event,pairs,profile_groups,computers,median_gap_seconds
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,827,2,3,0.2076817
+Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,546,2,4,1.52258695
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,316,2,2,3.185e-05
+Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,32,1,3,0.01714315
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,24,1,2,0.11769755
+Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,7,1,2,24.2762095
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,2,1,1,5.65859925
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,2,1,1,44.74834065
+.NET Runtime | Application | 1026,.NET Runtime 1026,.NET Runtime | Application | 1026,.NET Runtime 1026,1,1,1,0.0370317
+Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,1,1,1,17.8094221
+Microsoft-Windows-Security-Auditing | Security | 4722,Security 4722,Microsoft-Windows-Security-Auditing | Security | 4738,Security 4738,1,1,1,0.0008908
+Microsoft-Windows-Security-Auditing | Security | 4733,Security 4733,Microsoft-Windows-Security-Auditing | Security | 4729,Security 4729,1,1,1,0.0012313
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,1,1,1,0.0326948
+Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,1,1,1,7.7960185

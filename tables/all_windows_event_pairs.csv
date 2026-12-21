@@ -1,0 +1,811 @@
+﻿event,next_event,pairs
+Sysmon 11,Sysmon 11,14194
+Sysmon 1,Sysmon 1,13027
+Windows Error Reporting 1001,Windows Error Reporting 1001,11270
+Sysmon 1,Sysmon 11,5950
+Sysmon 255,Sysmon 255,5818
+Sysmon 11,Sysmon 1,5806
+Sysmon 10,Sysmon 10,2090
+Application Error 1000,Windows Error Reporting 1001,1526
+Sysmon 7,Sysmon 7,1377
+MsiInstaller 1035,MsiInstaller 1035,766
+Sysmon 13,Sysmon 13,726
+Sysmon 7,Sysmon 11,693
+Security 4624,Security 4624,689
+Sysmon 11,Sysmon 7,677
+Sysmon 7,Microsoft-Windows-Security-SPP 16384,662
+Windows Error Reporting 1001,Application Error 1000,559
+Sysmon 11,Security 4624,499
+Security 4624,Application Error 1000,441
+Sysmon 1,Sysmon 7,417
+Windows Error Reporting 1001,Sysmon 11,417
+Sysmon 11,Microsoft-Windows-DNS-Client 1014,411
+Security 4624,Sysmon 7,410
+Microsoft-Windows-DNS-Client 1014,Sysmon 11,394
+Sysmon 11,Application Error 1000,375
+Windows Error Reporting 1001,Sysmon 7,365
+Windows Error Reporting 1001,Application Hang 1002,347
+Windows Error Reporting 1001,Sysmon 1,334
+Sysmon 3,Sysmon 3,323
+Microsoft-Windows-DNS-Client 1014,Security 4624,316
+Sysmon 7,Security 4624,313
+Security 4624,Sysmon 11,305
+Sysmon 11,Windows Error Reporting 1001,304
+Microsoft-Windows-DNS-Client 1014,Windows Error Reporting 1001,296
+Sysmon 7,Sysmon 1,294
+Windows Error Reporting 1001,Microsoft-Windows-DNS-Client 1014,281
+Sysmon 1,Security 4624,281
+Security 4624,Microsoft-Windows-DNS-Client 1014,262
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-DNS-Client 1014,258
+Microsoft-Windows-DNS-Client 1014,Sysmon 1,252
+Sysmon 1,Windows Error Reporting 1001,241
+Security 4624,Microsoft-Windows-Security-SPP 16384,239
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-DNS-Client 1014,238
+Windows Error Reporting 1001,Security 4624,236
+Microsoft-Windows-Security-SPP 16384,Sysmon 11,235
+Sysmon 1,Microsoft-Windows-DNS-Client 1014,226
+Security 4624,Sysmon 1,218
+Sysmon 7,Microsoft-Windows-DNS-Client 1014,217
+Security 4624,Windows Error Reporting 1001,197
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-Security-SPP 8198,192
+Microsoft-Windows-DistributedCOM 10001,Microsoft-Windows-DistributedCOM 10001,191
+Microsoft-Windows-DNS-Client 1014,Sysmon 7,189
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-Security-SPP 16384,188
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-DNS-Client 1014,183
+Microsoft-Windows-Security-SPP 8200,Microsoft-Windows-Security-SPP 1014,182
+Microsoft-Windows-Security-SPP 16384,Security 4624,181
+Application Error 1000,Sysmon 11,161
+Microsoft-Windows-Security-SPP 16384,Sysmon 7,152
+Service Control Manager 7040,Security 4624,140
+Application Error 1000,Sysmon 1,134
+Sysmon 1,Application Error 1000,133
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-Security-SPP 16384,131
+Sysmon 10,Sysmon 11,131
+Sysmon 11,Service Control Manager 7040,131
+Microsoft-Windows-Security-SPP 8198,Sysmon 7,129
+Microsoft-Windows-DNS-Client 1014,Application Error 1000,128
+Microsoft-Windows-Security-SPP 16384,Sysmon 1,123
+Application Hang 1002,Application Error 1000,107
+Service Control Manager 7040,Service Control Manager 7040,105
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-Security-SPP 16384,104
+Application Hang 1002,Windows Error Reporting 1001,103
+Sysmon 11,Sysmon 10,99
+Sysmon 13,Sysmon 1,99
+Windows Error Reporting 1001,Microsoft-Windows-Security-SPP 16384,95
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-Security-SPP 8200,92
+Microsoft-Windows-Security-SPP 1014,Microsoft-Windows-Security-SPP 8198,85
+Application Hang 1002,Application Hang 1002,84
+Security 4624,Service Control Manager 7040,84
+Sysmon 7,Windows Error Reporting 1001,82
+Sysmon 11,Microsoft-Windows-Security-SPP 16384,82
+Microsoft-Windows-Security-SPP 16384,Windows Error Reporting 1001,81
+Service Control Manager 7009,Service Control Manager 7000,81
+Application Error 1000,Application Error 1000,80
+Service Control Manager 7040,Sysmon 11,72
+Security 4719,Security 4719,71
+Microsoft-Windows-Security-SPP 16384,Service Control Manager 7040,69
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-Security-SPP 8198,66
+Windows Error Reporting 1001,Service Control Manager 7040,62
+Service Control Manager 7040,Sysmon 1,60
+Application Hang 1002,Sysmon 11,59
+Microsoft-Windows-DistributedCOM 10016,Microsoft-Windows-DistributedCOM 10016,58
+Application Hang 1002,Sysmon 1,57
+ESENT 302,ESENT 326,57
+Sysmon 11,Sysmon 13,57
+Service Control Manager 7040,Microsoft-Windows-DNS-Client 1014,57
+Security 4624,Service Control Manager 7009,56
+Security 4624,Application Hang 1002,55
+Microsoft-Windows-DNS-Client 1014,Service Control Manager 7040,53
+Sysmon 1,Sysmon 3,52
+Application Hang 1002,Security 4624,51
+Microsoft-Windows-Security-SPP 8198,Sysmon 11,49
+Sysmon 10,Microsoft-Windows-DNS-Client 1014,48
+Sysmon 1,Microsoft-Windows-Security-SPP 16384,48
+Service Control Manager 7040,Sysmon 3,47
+Microsoft-Windows-Security-SPP 16384,VSS 8224,47
+Service Control Manager 7040,Sysmon 7,46
+Sysmon 1,Service Control Manager 7040,46
+Sysmon 3,Sysmon 11,46
+Sysmon 3,Sysmon 1,45
+Sysmon 10,Sysmon 1,44
+Security 4624,Microsoft-Windows-Winlogon 6003,44
+ESENT 301,ESENT 302,43
+Microsoft-Windows-Security-SPP 8200,Microsoft-Windows-Security-SPP 8198,43
+Sysmon 1,Sysmon 13,42
+Microsoft-Windows-Security-SPP 1014,Microsoft-Windows-Security-SPP 8200,41
+ESENT 102,ESENT 300,41
+ESENT 300,ESENT 301,41
+Security 4634,Security 4634,41
+Sysmon 1,Sysmon 10,41
+Microsoft-Windows-Security-SPP 8198,Security 4624,40
+Application Error 1000,Microsoft-Windows-DNS-Client 1014,39
+Security 4624,Microsoft-Windows-Security-SPP 8198,38
+Microsoft-Windows-Security-SPP 8198,Sysmon 1,37
+Microsoft-Windows-Security-SPP 8198,Windows Error Reporting 1001,37
+Service Control Manager 7040,Microsoft-Windows-Security-SPP 16384,37
+Security 4624,ESENT 102,37
+Sysmon 10,Sysmon 7,36
+Microsoft-Windows-Winlogon 6000,Sysmon 13,36
+Security 4625,Security 4625,36
+Sysmon 7,Sysmon 10,36
+Microsoft-Windows-Security-SPP 16384,Sysmon 10,34
+Application Hang 1002,Microsoft-Windows-DNS-Client 1014,34
+MsiInstaller 1035,Sysmon 1,34
+Sysmon 1,MsiInstaller 1035,34
+Sysmon 11,VSS 8224,34
+Security 4624,MsiInstaller 1035,33
+Service Control Manager 7000,Microsoft-Windows-DistributedCOM 10005,33
+Sysmon 7,Microsoft-Windows-Security-SPP 8198,33
+Microsoft-Windows-DistributedCOM 10016,Sysmon 11,31
+Microsoft-Windows-Security-SPP 16384,Application Error 1000,31
+ESENT 326,Microsoft-Windows-Search 1003,30
+VSS 8224,Sysmon 11,30
+Sysmon 10,Security 4624,29
+Security 4624,Sysmon 10,29
+Microsoft-Windows-DistributedCOM 10010,Microsoft-Windows-DistributedCOM 10010,29
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-Security-SPP 8198,29
+Microsoft-Windows-TPM-WMI 1796,Security 4624,29
+Sysmon 13,Sysmon 11,28
+Sysmon 11,Sysmon 3,27
+Microsoft-Windows-Winlogon 6003,Microsoft-Windows-Winlogon 6000,27
+Sysmon 13,Sysmon 7,27
+Sysmon 13,Microsoft-Windows-Winlogon 6000,26
+Sysmon 7,Service Control Manager 7040,26
+Sysmon 11,Microsoft-Windows-DistributedCOM 10016,26
+Service Control Manager 7009,Security 4624,25
+VSS 8224,Security 4624,25
+Windows Error Reporting 1001,Microsoft-Windows-Security-SPP 8198,25
+Sysmon 1,Application Hang 1002,24
+Windows Error Reporting 1001,MsiInstaller 1035,24
+Sysmon 1,Microsoft-Windows-Eventlog 104,23
+Sysmon 13,Security 4624,22
+Security 5061,Security 5061,21
+Application Error 1000,Security 4624,21
+Service Control Manager 7045,Sysmon 13,20
+Service Control Manager 7040,Windows Error Reporting 1001,20
+Microsoft-Windows-Winlogon 6003,Sysmon 13,20
+Sysmon 1,Microsoft-Windows-Security-SPP 8198,20
+Microsoft-Windows-Security-SPP 1014,Microsoft-Windows-DNS-Client 1014,19
+MsiInstaller 1035,Windows Error Reporting 1001,18
+Microsoft-Windows-Winlogon 6000,Microsoft-Windows-User Profiles Service 1530,18
+Windows Error Reporting 1001,Microsoft-Windows-DistributedCOM 10001,18
+Sysmon 7,VSS 8224,18
+Sysmon 11,Application Hang 1002,18
+Microsoft-Windows-DNS-Client 1014,Sysmon 10,18
+Windows Error Reporting 1001,Microsoft-Windows-Security-SPP 8200,17
+Security 4624,VSS 8224,17
+VSS 8224,Sysmon 1,17
+Application Error 1000,Microsoft-Windows-Winlogon 1002,17
+Microsoft-Windows-Winlogon 6000,Security 4624,17
+Sysmon 8,Sysmon 1,17
+Security 4616,Security 4616,17
+Security 4647,Microsoft-Windows-Winlogon 6000,17
+Service Control Manager 7000,Security 4624,17
+Microsoft-Windows-DNS-Client 1014,Service Control Manager 7009,17
+Security 4624,Security 4634,17
+Microsoft-Windows-Eventlog 104,Sysmon 1,17
+VSS 8224,Microsoft-Windows-Security-SPP 16384,16
+Microsoft-Windows-User Profiles Service 1530,Microsoft-Windows-Winlogon 6000,16
+Service Control Manager 7045,Security 4624,16
+Security 4738,Sysmon 1,16
+Windows Error Reporting 1001,Sysmon 10,16
+Microsoft-Windows-Eventlog 104,Sysmon 11,16
+VSS 8224,Sysmon 7,16
+Sysmon 1,Service Control Manager 7045,16
+ESENT 301,ESENT 301,15
+Microsoft-Windows-DistributedCOM 10016,Application Error 1000,15
+ESENT 102,ESENT 326,15
+Application Hang 1002,Microsoft-Windows-Security-SPP 16384,14
+Sysmon 1,Security 4738,14
+Service Control Manager 7040,Application Error 1000,14
+Application Error 1000,Sysmon 7,14
+Application Hang 1002,Service Control Manager 7040,14
+Sysmon 7,Microsoft-Windows-DistributedCOM 10016,14
+Sysmon 11,Microsoft-Windows-Security-SPP 8198,14
+Service Control Manager 7045,Service Control Manager 7040,13
+Microsoft-Windows-User Profiles Service 1530,Microsoft-Windows-User Profiles Service 1530,13
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-Security-SPP 1014,13
+Microsoft-Windows-Search 1003,Security 4624,13
+Microsoft-Windows-DistributedCOM 10016,Microsoft-Windows-Security-SPP 16384,13
+Microsoft-Windows-DistributedCOM 10010,Microsoft-Windows-DNS-Client 1014,13
+Microsoft-Windows-DistributedCOM 10005,Service Control Manager 7009,13
+Security 4624,Microsoft-Windows-DistributedCOM 10010,13
+VSS 8224,Service Control Manager 7040,13
+Service Control Manager 7045,Sysmon 1,12
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-Security-SPP 8200,12
+MsiInstaller 1035,Application Error 1000,12
+Microsoft-Windows-Winlogon 6000,Microsoft-Windows-Winlogon 6000,12
+Microsoft-Windows-DistributedCOM 10010,Security 4624,12
+Sysmon 11,Sysmon 8,12
+Sysmon 7,Application Error 1000,12
+VSS 8224,Microsoft-Windows-DNS-Client 1014,12
+Sysmon 3,Service Control Manager 7040,11
+Windows Error Reporting 1001,VSS 8224,11
+Microsoft-Windows-Search 1003,Sysmon 1,11
+Sysmon 7,Microsoft-Windows-Security-SPP 8200,11
+Service Control Manager 7040,Microsoft-Windows-DistributedCOM 10016,11
+Microsoft-Windows-DistributedCOM 10005,Security 4624,11
+Microsoft-Windows-TPM-WMI 1796,Microsoft-Windows-DNS-Client 1014,11
+Application Error 1000,Microsoft-Windows-Security-SPP 16384,11
+Sysmon 10,Windows Error Reporting 1001,11
+Sysmon 7,Sysmon 13,11
+Windows Error Reporting 1001,Service Control Manager 7045,11
+Microsoft-Windows-DistributedCOM 10016,Microsoft-Windows-DNS-Client 1014,10
+Sysmon 11,Service Control Manager 7045,10
+Sysmon 1,Microsoft-Windows-DistributedCOM 10016,10
+MsiInstaller 1035,Sysmon 11,10
+Security 4624,Microsoft-Windows-TPM-WMI 1796,10
+Security 4776,Security 4625,10
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-TPM-WMI 1796,10
+Microsoft-Windows-Winlogon 1002,Application Error 1000,9
+Security 4624,Security 4647,9
+Security 4624,Microsoft-Windows-Search 1003,9
+Sysmon 3,Microsoft-Windows-DNS-Client 1014,9
+Microsoft-Windows-Security-SPP 1014,Windows Error Reporting 1001,9
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-DistributedCOM 10010,9
+Security 4616,Security 4624,9
+Security 4624,MsiInstaller 1040,9
+Microsoft-Windows-TPM-WMI 1796,Sysmon 7,9
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-DistributedCOM 10016,8
+Microsoft-Windows-DNS-Client 1014,Application Hang 1002,8
+Security 4624,Service Control Manager 7045,8
+Microsoft-Windows-DistributedCOM 10016,Sysmon 7,8
+Security 4624,Sysmon 13,8
+Security 4625,Security 4624,8
+Microsoft-Windows-Search 1003,Sysmon 11,8
+Windows Error Reporting 1001,Microsoft-Windows-DistributedCOM 10016,8
+Sysmon 11,Microsoft-Windows-Eventlog 104,8
+Security 4616,Microsoft-Windows-DNS-Client 1014,8
+Sysmon 11,Microsoft-Windows-TPM-WMI 1796,8
+Sysmon 7,Service Control Manager 7045,8
+Service Control Manager 7000,Service Control Manager 7009,8
+Sysmon 3,Sysmon 7,8
+Service Control Manager 7040,Service Control Manager 7045,8
+Application Error 1000,Sysmon 10,7
+Sysmon 7,ESENT 102,7
+Microsoft-Windows-DistributedCOM 10016,ESENT 102,7
+Microsoft-Windows-DistributedCOM 10001,Application Error 1000,7
+Service Control Manager 7000,Microsoft-Windows-DNS-Client 1014,7
+Microsoft-Windows-WMI 10,Microsoft-Windows-TPM-WMI 1796,7
+Sysmon 1,Microsoft-Windows-Winlogon 6000,7
+Sysmon 1,Microsoft-Windows-TPM-WMI 1796,7
+Sysmon 1,Microsoft-Windows-Security-SPP 8200,7
+Sysmon 3,Microsoft-Windows-DistributedCOM 10016,7
+Microsoft-Windows-Eventlog 104,Microsoft-Windows-Eventlog 104,7
+Security 4616,Sysmon 1,7
+MsiInstaller 1035,Microsoft-Windows-DNS-Client 1014,7
+Microsoft-Windows-DistributedCOM 10005,Microsoft-Windows-DNS-Client 1014,7
+ESENT 326,Security 4616,7
+Microsoft-Windows-Security-SPP 16384,Service Control Manager 7045,7
+Service Control Manager 7011,Microsoft-Windows-DNS-Client 1014,6
+Microsoft-Windows-WindowsUpdateClient 20,Windows Error Reporting 1001,6
+Microsoft-Windows-Security-SPP 8200,Microsoft-Windows-DNS-Client 1014,6
+Service Control Manager 7045,Service Control Manager 7045,6
+Security 4719,Sysmon 1,6
+Sysmon 1,VSS 8224,6
+Application Error 1000,Service Control Manager 7040,6
+Security 4722,Security 4738,6
+Service Control Manager 7045,Microsoft-Windows-DNS-Client 1014,6
+Microsoft-Windows-Winlogon 6000,Sysmon 1,6
+Security 4624,Microsoft-Windows-MSDTC Client 2 4104,6
+Security 4616,Sysmon 7,6
+ESENT 326,Microsoft-Windows-WMI 10,6
+Security 4624,Microsoft-Windows-Security-SPP 8200,6
+Sysmon 7,Sysmon 255,6
+Security 4624,Microsoft-Windows-DistributedCOM 10016,6
+Microsoft-Windows-DistributedCOM 10016,Sysmon 1,6
+Microsoft-Windows-DistributedCOM 10016,Service Control Manager 7040,6
+ESENT 326,Sysmon 13,6
+Security 4625,Security 4776,6
+Microsoft-Windows-DNS-Client 1014,Security 4616,6
+Microsoft-Windows-Security-SPP 16384,Application Hang 1002,6
+Security 4616,Sysmon 11,6
+Microsoft-Windows-Security-SPP 8198,Application Error 1000,6
+Microsoft-Windows-DistributedCOM 10016,Windows Error Reporting 1001,6
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-WMI 10,6
+Security 4616,Microsoft-Windows-Security-SPP 16384,6
+Sysmon 11,Security 4616,6
+Sysmon 1,Security 4719,6
+MsiInstaller 1035,Security 4624,6
+VSS 8224,Windows Error Reporting 1001,6
+Security 4634,Security 4624,6
+Service Control Manager 7040,VSS 8224,6
+Microsoft-Windows-Winlogon 1002,Windows Error Reporting 1001,5
+Sysmon 3,Windows Error Reporting 1001,5
+Service Control Manager 7040,Sysmon 10,5
+Microsoft-Windows-DNS-Client 1014,VSS 8224,5
+Application Hang 1002,Sysmon 7,5
+Microsoft-Windows-WMI 10,Sysmon 1,5
+Microsoft-Windows-WMI 10,Security 4624,5
+Sysmon 7,Microsoft-Windows-TPM-WMI 1796,5
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-DistributedCOM 10016,5
+Service Control Manager 7045,Sysmon 7,5
+MsiInstaller 1040,Sysmon 11,5
+MsiInstaller 1040,Sysmon 1,5
+Sysmon 1,ESENT 102,5
+Sysmon 255,Sysmon 7,5
+Microsoft-Windows-DistributedCOM 10010,Service Control Manager 7009,5
+Sysmon 1,Security 4625,5
+Service Control Manager 7009,Service Control Manager 7009,5
+Service Control Manager 7009,Microsoft-Windows-DNS-Client 1014,5
+Sysmon 20,Sysmon 11,5
+ESENT 326,Sysmon 11,5
+Sysmon 255,Security 4624,5
+ESENT 326,Sysmon 1,5
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-Security-SPP 8200,5
+Windows Error Reporting 1001,Microsoft-Windows-WMI 10,4
+Microsoft-Windows-Search 1003,Sysmon 7,4
+Microsoft-Windows-WMI 10,Microsoft-Windows-Search 1003,4
+Microsoft-Windows-DistributedCOM 10001,Windows Error Reporting 1001,4
+Windows Error Reporting 1001,Security 4625,4
+Security 4625,Sysmon 3,4
+Microsoft-Windows-WMI 10,Sysmon 20,4
+Microsoft-Windows-WMI 5611,Security 4624,4
+Service Control Manager 7040,Application Hang 1002,4
+Microsoft-Windows-Security-SPP 8198,Service Control Manager 7040,4
+Microsoft-Windows-DistributedCOM 10001,Sysmon 11,4
+Service Control Manager 7023,Security 4624,4
+Sysmon 11,Sysmon 20,4
+Service Control Manager 7040,ESENT 102,4
+Sysmon 11,Sysmon 255,4
+Microsoft-Windows-Winlogon 1002,Security 4624,4
+Application Error 1000,Microsoft-Windows-DistributedCOM 10016,4
+Microsoft-Windows-TPM-WMI 1796,Windows Error Reporting 1001,4
+ESENT 326,Sysmon 7,4
+Microsoft-Windows-Search 1003,Microsoft-Windows-Security-SPP 16384,4
+Windows Error Reporting 1001,Sysmon 3,4
+MsiInstaller 1035,Application Hang 1002,4
+Sysmon 11,Microsoft-Windows-WMI 10,4
+VSS 8224,Sysmon 10,4
+Microsoft-Windows-DNS-Client 1014,MsiInstaller 1035,4
+Service Control Manager 7040,Microsoft-Windows-Security-SPP 8198,4
+Microsoft-Windows-PerfNet 2002,Security 4624,4
+Security 4624,Service Control Manager 7023,4
+Sysmon 1,Security 4722,4
+Sysmon 11,MsiInstaller 1035,4
+Microsoft-Windows-Winlogon 6003,Security 4624,4
+Sysmon 11,Microsoft-Windows-Security-SPP 8200,4
+Microsoft-Windows-DistributedCOM 10005,Microsoft-Windows-DistributedCOM 10010,4
+Sysmon 7,Security 4616,4
+Sysmon 1,Microsoft-Windows-DistributedCOM 10010,4
+Application Error 1000,Sysmon 3,3
+Service Control Manager 7040,Security 4634,3
+Microsoft-Windows-WMI 10,Microsoft-Windows-Security-SPP 16384,3
+Sysmon 11,Security 4625,3
+Sysmon 11,Service Control Manager 7009,3
+Application Error 1000,Sysmon 255,3
+Security 4634,Windows Error Reporting 1001,3
+Sysmon 10,Application Error 1000,3
+Security 4625,Sysmon 11,3
+Microsoft-Windows-TPM-WMI 1796,Sysmon 11,3
+Windows Error Reporting 1001,Microsoft-Windows-Eventlog 104,3
+Microsoft-Windows-Winlogon 6000,ESENT 102,3
+Microsoft-Windows-Winlogon 6000,Microsoft-Windows-DNS-Client 1014,3
+Microsoft-Windows-Winlogon 1002,Sysmon 1,3
+Microsoft-Windows-WMI 10,ESENT 102,3
+Service Control Manager 7045,Sysmon 11,3
+Microsoft-Windows-DistributedCOM 10001,Sysmon 1,3
+Microsoft-Windows-DistributedCOM 10001,Microsoft-Windows-DNS-Client 1014,3
+Sysmon 7,Security 4625,3
+MsiInstaller 11707,MsiInstaller 1033,3
+Sysmon 1,Microsoft-Windows-Search 1003,3
+Microsoft-Windows-DistributedCOM 10010,Sysmon 7,3
+Microsoft-Windows-Security-SPP 1014,Microsoft-Windows-Security-SPP 16384,3
+Sysmon 3,Security 4624,3
+Microsoft-Windows-DNS-Client 1014,Service Control Manager 7045,3
+Sysmon 8,Sysmon 8,3
+Security 4738,Security 4738,3
+Microsoft-Windows-Winlogon 6003,Sysmon 7,3
+Sysmon 11,Microsoft-Windows-Search 1003,3
+Service Control Manager 7045,Microsoft-Windows-Security-SPP 16384,3
+Sysmon 13,Service Control Manager 7040,3
+Sysmon 255,Application Error 1000,3
+Microsoft-Windows-Security-SPP 16384,Sysmon 13,3
+Service Control Manager 7000,Sysmon 11,3
+Service Control Manager 7000,Windows Error Reporting 1001,3
+Sysmon 1,Microsoft-Windows-Winlogon 1002,3
+Service Control Manager 7009,Microsoft-Windows-DistributedCOM 10010,3
+Microsoft-Windows-Winlogon 6000,Sysmon 11,3
+Microsoft-Windows-DistributedCOM 10010,Security 4647,3
+Sysmon 1,MsiInstaller 1040,3
+Microsoft-Windows-Winlogon 6000,Sysmon 7,3
+Security 4616,Service Control Manager 7040,3
+Microsoft-Windows-Winlogon 6000,Microsoft-Windows-WMI 10,3
+Security 4624,Microsoft-Windows-Security-SPP 1016,3
+ESENT 326,Security 4624,3
+Sysmon 10,Sysmon 8,3
+Microsoft-Windows-DistributedCOM 10016,Security 4624,3
+Microsoft-Windows-MSDTC Client 2 4104,Service Control Manager 7040,3
+Microsoft-Windows-Perflib 1008,Microsoft-Windows-PerfNet 2002,3
+Microsoft-Windows-Security-SPP 1014,Microsoft-Windows-Security-SPP 1014,3
+Microsoft-Windows-Search 1010,ESENT 102,3
+Sysmon 255,Sysmon 1,3
+Microsoft-Windows-MSDTC Client 2 4104,Security 4624,3
+Security 4624,Microsoft-Windows-WMI 10,3
+Sysmon 11,Microsoft-Windows-DistributedCOM 10001,3
+ESENT 326,Service Control Manager 7040,3
+Microsoft-Windows-DNS-Client 1014,Sysmon 13,3
+Microsoft-Windows-MSDTC 2 4104,Microsoft-Windows-MSDTC Client 2 4104,3
+Security 4634,Sysmon 1,3
+Security 4625,Microsoft-Windows-DNS-Client 1014,3
+Security 4634,Microsoft-Windows-DNS-Client 1014,3
+Microsoft-Windows-Search 1008,Microsoft-Windows-Search 1010,3
+Microsoft-Windows-Security-SPP 1016,Security 4624,3
+Microsoft-Windows-Security-SPP 1014,Sysmon 11,3
+Microsoft-Windows-Security-SPP 1014,Sysmon 7,3
+Microsoft-Windows-MSDTC Client 2 4104,Microsoft-Windows-Perflib 1008,3
+Microsoft-Windows-MSDTC Client 2 4104,Microsoft-Windows-MSDTC 2 4104,3
+ESENT 102,Sysmon 7,3
+Security 4625,Sysmon 1,3
+Sysmon 1,Sysmon 255,3
+Sysmon 1,Service Control Manager 7009,3
+Security 5061,Security 4624,3
+Application Hang 1002,Service Control Manager 7045,3
+Windows Error Reporting 1001,Sysmon 13,3
+Windows Error Reporting 1001,Microsoft-Windows-Winlogon 1002,3
+Application Hang 1002,Sysmon 10,3
+Windows Error Reporting 1001,Microsoft-Windows-TPM-WMI 1796,3
+Windows Error Reporting 1001,Microsoft-Windows-DistributedCOM 10010,2
+Windows Error Reporting 1001,Service Control Manager 7034,2
+Windows Error Reporting 1001,Service Control Manager 7009,2
+Windows Error Reporting 1001,Security 4634,2
+Windows Error Reporting 1001,Microsoft-Windows-Winlogon 6003,2
+Application Error 1000,Microsoft-Windows-Security-SPP 8200,2
+Sysmon 10,Service Control Manager 7040,2
+Sysmon 10,Microsoft-Windows-Winlogon 1002,2
+Sysmon 1,Sysmon 8,2
+Security 4732,Sysmon 1,2
+Security 4728,Security 4720,2
+Security 4720,Security 4722,2
+Sysmon 1,Security 4776,2
+Security 4624,Sysmon 3,2
+Security 4634,Sysmon 11,2
+Security 4634,Service Control Manager 7040,2
+Security 4625,Windows Error Reporting 1001,2
+Security 4624,Sysmon 255,2
+Sysmon 11,ESENT 102,2
+Security 4624,Microsoft-Windows-PerfNet 2002,2
+Security 4616,Sysmon 10,2
+Security 4624,Security 4616,2
+Security 4781,Security 4738,2
+Security 4738,Sysmon 11,2
+Security 4738,Security 4781,2
+Sysmon 1,Security 4647,2
+Sysmon 1,Security 4634,2
+Sysmon 1,Security 4616,2
+Sysmon 1,Microsoft-Windows-Winlogon 6003,2
+MsiInstaller 1040,Windows Error Reporting 1001,2
+MsiInstaller 1040,Service Control Manager 7045,2
+MsiInstaller 1040,MsiInstaller 11707,2
+Sysmon 11,Microsoft-Windows-WindowsUpdateClient 20,2
+Sysmon 11,Microsoft-Windows-MSDTC Client 2 4104,2
+MsiInstaller 1035,Service Control Manager 7040,2
+MsiInstaller 1035,Microsoft-Windows-Security-SPP 16384,2
+MsiInstaller 1033,Sysmon 11,2
+Security 4616,Service Control Manager 7045,2
+Security 4616,Microsoft-Windows-Security-SPP 8198,2
+Sysmon 11,MsiInstaller 1040,2
+Microsoft-Windows-Winlogon 6003,Sysmon 1,2
+Service Control Manager 7000,Sysmon 1,2
+Service Control Manager 7000,Microsoft-Windows-DistributedCOM 10010,2
+Security 6281,Security 6281,2
+Service Control Manager 7009,Sysmon 1,2
+Microsoft-Windows-Winlogon 1002,Microsoft-Windows-Security-SPP 16384,2
+Sysmon 11,Sysmon 17,2
+Sysmon 11,Security 5061,2
+Microsoft-Windows-WindowsUpdateClient 20,Microsoft-Windows-Security-SPP 16384,2
+Microsoft-Windows-WinRM 10142,Sysmon 11,2
+Microsoft-Windows-WMI 5611,Microsoft-Windows-DNS-Client 1014,2
+Microsoft-Windows-WMI 10,Windows Error Reporting 1001,2
+Microsoft-Windows-WMI 10,Microsoft-Windows-DistributedCOM 10016,2
+Microsoft-Windows-Winlogon 6000,Microsoft-Windows-Security-SPP 16384,2
+Microsoft-Windows-TPM-WMI 1796,Microsoft-Windows-Security-SPP 16384,2
+Sysmon 13,Microsoft-Windows-DNS-Client 1014,2
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-WMI 10,2
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-TPM-WMI 1796,2
+Microsoft-Windows-WER-SystemErrorReporting 1001,Security 4624,2
+Sysmon 20,Microsoft-Windows-WMI 10,2
+Sysmon 17,Sysmon 11,2
+Sysmon 13,Sysmon 10,2
+Service Control Manager 7045,Windows Error Reporting 1001,2
+Microsoft-Windows-Security-SPP 16384,Security 5061,2
+Microsoft-Windows-Security-SPP 16384,Security 4647,2
+Microsoft-Windows-Security-SPP 16384,MsiInstaller 1035,2
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-Security-SPP 1014,2
+Microsoft-Windows-Security-SPP 1014,Sysmon 1,2
+Sysmon 3,Security 4625,2
+Sysmon 255,Sysmon 11,2
+Sysmon 3,Service Control Manager 7045,2
+Microsoft-Windows-Eventlog 1102,Microsoft-Windows-Eventlog 104,2
+Sysmon 7,Microsoft-Windows-DistributedCOM 10010,2
+Microsoft-Windows-Eventlog 104,Application Error 1000,2
+Microsoft-Windows-DistributedCOM 10010,Microsoft-Windows-Winlogon 6000,2
+Sysmon 7,MsiInstaller 1035,2
+Sysmon 7,Microsoft-Windows-Winlogon 6003,2
+Service Control Manager 7040,Microsoft-Windows-Search 1003,2
+Microsoft-Windows-DistributedCOM 10005,Windows Error Reporting 1001,2
+Microsoft-Windows-DistributedCOM 10010,Windows Error Reporting 1001,2
+Microsoft-Windows-DNS-Client 1014,Sysmon 3,2
+Microsoft-Windows-DNS-Client 1014,Service Control Manager 7011,2
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-Search 1003,2
+VSS 8224,Application Error 1000,2
+Sysmon 8,Sysmon 11,2
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-WMI 10,2
+ESENT 102,Security 4624,2
+VSS 8224,Service Control Manager 7045,2
+Application Error 1000,Service Control Manager 7031,2
+Application Hang 1002,Security 4634,2
+Application Hang 1002,Security 4625,2
+Application Hang 1002,MsiInstaller 1035,2
+Application Hang 1002,Microsoft-Windows-Security-SPP 8198,2
+Service Control Manager 7045,Application Error 1000,2
+Service Control Manager 7040,Security 4616,2
+Windows Error Reporting 1001,Microsoft-Windows-WindowsUpdateClient 20,2
+Application Error 1000,Application Hang 1002,2
+.NET Runtime 1023,Application Error 1000,1
+Application Error 1000,Microsoft-Windows-DistributedCOM 10010,1
+Application Error 1000,Microsoft-Windows-Eventlog 104,1
+Application Error 1000,Microsoft-Windows-Security-SPP 8198,1
+Application Error 1000,MsiInstaller 1035,1
+Application Error 1000,MsiInstaller 1040,1
+Application Error 1000,Security 4616,1
+Application Error 1000,Security 4625,1
+Application Error 1000,Security 4634,1
+Application Error 1000,Security 6281,1
+Windows Error Reporting 1001,Security 4616,1
+ESENT 301,Microsoft-Windows-DNS-Client 1014,1
+ESENT 102,Windows Error Reporting 1001,1
+ESENT 102,Sysmon 11,1
+ESENT 102,Sysmon 1,1
+ESENT 102,Security 4616,1
+ESENT 102,Microsoft-Windows-WMI 10,1
+Volsnap 36,Service Control Manager 7040,1
+Volsnap 36,Microsoft-Windows-Security-SPP 16384,1
+VSS 8225,Security 4624,1
+VSS 8224,Sysmon 255,1
+VSS 8224,Microsoft-Windows-Winlogon 6003,1
+VSS 8224,Microsoft-Windows-Security-SPP 8200,1
+VSS 8224,Microsoft-Windows-Security-SPP 8198,1
+ESENT 482,Security 4624,1
+ESENT 326,VSS 8224,1
+ESENT 326,Service Control Manager 7045,1
+Service Control Manager 7030,Sysmon 13,1
+Service Control Manager 7024,Sysmon 11,1
+Service Control Manager 7023,Windows Error Reporting 1001,1
+Service Control Manager 7011,Sysmon 1,1
+Service Control Manager 7011,Microsoft-Windows-DistributedCOM 10005,1
+Service Control Manager 7009,Sysmon 13,1
+Service Control Manager 7009,Service Control Manager 7011,1
+Service Control Manager 7009,Microsoft-Windows-Winlogon 1002,1
+Service Control Manager 7009,Microsoft-Windows-DistributedCOM 10005,1
+Sysmon 1,Microsoft-Windows-DistributedCOM 10001,1
+Sysmon 1,ESENT 326,1
+Sysmon 1,ESENT 302,1
+Sysmon 1,ESENT 300,1
+Service Control Manager 7040,Microsoft-Windows-MSDTC Client 2 4104,1
+Service Control Manager 7040,ESENT 301,1
+Service Control Manager 7034,VSS 8224,1
+Security 5061,VSS 8224,1
+Security 5061,Sysmon 13,1
+Security 5061,Sysmon 11,1
+Security 5061,Sysmon 1,1
+Security 5061,Microsoft-Windows-Security-SPP 16384,1
+Security 5061,Microsoft-Windows-DNS-Client 1014,1
+Security 4738,Sysmon 7,1
+Sysmon 1,Security 4728,1
+Sysmon 1,Security 4725,1
+Sysmon 1,Microsoft-Windows-WinRM 10142,1
+Service Control Manager 7000,Service Control Manager 7011,1
+Service Control Manager 7000,Service Control Manager 7000,1
+Service Control Manager 7000,Microsoft-Windows-Security-SPP 8200,1
+Service Control Manager 7000,Application Error 1000,1
+Security 6281,Windows Error Reporting 1001,1
+Security 6281,Application Error 1000,1
+Sysmon 10,Application Hang 1002,1
+Sysmon 1,Volsnap 36,1
+Sysmon 1,VSS 8217,1
+Security 4738,Security 4732,1
+Security 4738,Security 4624,1
+Security 4733,Security 4729,1
+Security 4729,Security 4726,1
+Security 4725,Security 4738,1
+Security 4722,Sysmon 1,1
+Security 4672,Sysmon 7,1
+Security 4634,Sysmon 255,1
+Sysmon 1,Sysmon 26,1
+Sysmon 1,Sysmon 2,1
+Sysmon 1,Service Control Manager 7011,1
+Sysmon 1,Security 4732,1
+Security 5379,Security 4624,1
+Security 4625,Microsoft-Windows-Security-SPP 16384,1
+Security 4625,Application Hang 1002,1
+Security 4624,VSS 8225,1
+Security 4624,Sysmon 8,1
+Security 4634,Sysmon 10,1
+Security 4634,Security 4647,1
+Security 4634,Microsoft-Windows-Security-SPP 8198,1
+Security 4634,Microsoft-Windows-Security-SPP 16384,1
+Security 4634,Microsoft-Windows-DistributedCOM 10010,1
+Security 4634,Application Hang 1002,1
+Security 4634,Application Error 1000,1
+Sysmon 10,Service Control Manager 7009,1
+Sysmon 10,Security 4728,1
+Sysmon 10,Microsoft-Windows-TPM-WMI 1796,1
+Sysmon 10,Microsoft-Windows-Security-SPP 8198,1
+Sysmon 10,Microsoft-Windows-Security-SPP 16384,1
+Security 4624,Security 4625,1
+Security 4624,Microsoft-Windows-Winlogon 6000,1
+Security 4624,Microsoft-Windows-Winlogon 1002,1
+Security 4624,Microsoft-Windows-WER-SystemErrorReporting 1001,1
+Security 4624,Microsoft-Windows-Search 1008,1
+Sysmon 11,Microsoft-Windows-DistributedCOM 10005,1
+Sysmon 10,VSS 8224,1
+Sysmon 10,Service Control Manager 7045,1
+Security 4624,Security 6281,1
+Security 4624,Security 5379,1
+Security 4624,Security 5061,1
+Security 4624,Security 4776,1
+Security 4624,Security 4672,1
+Security 4625,Service Control Manager 7040,1
+Security 4625,MsiInstaller 1035,1
+Security 4625,Microsoft-Windows-Security-SPP 8198,1
+MsiInstaller 1035,Security 4625,1
+MsiInstaller 1035,Microsoft-Windows-DistributedCOM 10016,1
+MsiInstaller 1033,Microsoft-Windows-Security-SPP 16384,1
+Security 4616,Microsoft-Windows-WMI 5611,1
+Security 4616,ESENT 102,1
+MsiInstaller 1040,Application Error 1000,1
+Sysmon 11,Microsoft-Windows-Winlogon 6003,1
+Sysmon 11,Microsoft-Windows-Winlogon 6000,1
+Sysmon 11,Microsoft-Windows-Winlogon 1002,1
+Sysmon 11,Microsoft-Windows-WER-SystemErrorReporting 1001,1
+Sysmon 11,Microsoft-Windows-Security-SPP 1014,1
+Sysmon 11,Microsoft-Windows-Search 1008,1
+Sysmon 11,Microsoft-Windows-Eventlog 23,1
+Security 4616,Windows Error Reporting 1001,1
+Security 4616,VSS 8224,1
+Security 4616,Sysmon 13,1
+Microsoft-Windows-WMI 10,ESENT 300,1
+Microsoft-Windows-Winlogon 1002,Service Control Manager 7040,1
+Microsoft-Windows-Winlogon 1002,Security 4634,1
+Microsoft-Windows-Winlogon 1002,Microsoft-Windows-Security-SPP 8200,1
+Microsoft-Windows-Winlogon 1002,Microsoft-Windows-DNS-Client 1014,1
+Microsoft-Windows-Winlogon 1002,Application Hang 1002,1
+Microsoft-Windows-WindowsUpdateClient 20,Security 4624,1
+Microsoft-Windows-WindowsUpdateClient 20,Microsoft-Windows-WindowsUpdateClient 20,1
+Sysmon 11,Service Control Manager 7023,1
+Sysmon 11,Security 4776,1
+Sysmon 11,Security 4738,1
+Microsoft-Windows-Winlogon 6003,Service Control Manager 7040,1
+Microsoft-Windows-Winlogon 6000,Windows Error Reporting 1001,1
+Microsoft-Windows-Winlogon 6000,Service Control Manager 7040,1
+Microsoft-Windows-Winlogon 6000,Security 5061,1
+MsiInstaller 1035,Sysmon 7,1
+Microsoft-Windows-User Profiles Service 1530,Sysmon 11,1
+Microsoft-Windows-User Profiles Service 1530,Security 4624,1
+Microsoft-Windows-TPM-WMI 1796,VSS 8224,1
+Microsoft-Windows-TPM-WMI 1796,Sysmon 8,1
+Microsoft-Windows-TPM-WMI 1796,Sysmon 1,1
+Microsoft-Windows-TPM-WMI 1796,Microsoft-Windows-Security-SPP 8198,1
+Sysmon 13,Security 4616,1
+Sysmon 13,Microsoft-Windows-TPM-WMI 1796,1
+Sysmon 13,Microsoft-Windows-Security-SPP 8198,1
+Sysmon 13,Microsoft-Windows-Security-SPP 16384,1
+Sysmon 13,Microsoft-Windows-DistributedCOM 10010,1
+Sysmon 13,Application Error 1000,1
+Sysmon 11,stornvme 11,1
+Microsoft-Windows-WMI 5611,Microsoft-Windows-Search 1003,1
+Microsoft-Windows-WMI 10,Sysmon 11,1
+Microsoft-Windows-WMI 10,Microsoft-Windows-DNS-Client 1014,1
+Microsoft-Windows-Security-SPP 16384,Security 4616,1
+Microsoft-Windows-Security-SPP 16384,MsiInstaller 1040,1
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-WindowsUpdateClient 20,1
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-Search 3100,1
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-DistributedCOM 10016,1
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-DistributedCOM 10010,1
+Microsoft-Windows-Security-SPP 16384,Volsnap 36,1
+Microsoft-Windows-Security-SPP 16384,Sysmon 255,1
+Sysmon 2,Sysmon 11,1
+Sysmon 13,Windows Error Reporting 1001,1
+Sysmon 13,Service Control Manager 7045,1
+Sysmon 13,Service Control Manager 7034,1
+Sysmon 13,Service Control Manager 7009,1
+Microsoft-Windows-Security-SPP 8200,Windows Error Reporting 1001,1
+Microsoft-Windows-Security-SPP 8198,Security 4616,1
+Microsoft-Windows-Security-SPP 8198,Microsoft-Windows-WindowsUpdateClient 20,1
+Microsoft-Windows-Search 1003,Sysmon 13,1
+Microsoft-Windows-Search 1003,Service Control Manager 7040,1
+Microsoft-Windows-Search 1003,Service Control Manager 7034,1
+Microsoft-Windows-Search 1003,Microsoft-Windows-Winlogon 6003,1
+Microsoft-Windows-Security-SPP 16384,Microsoft-Windows-DistributedCOM 10010,1
+Microsoft-Windows-Security-SPP 16384,ESENT 482,1
+Microsoft-Windows-Security-SPP 16384,ESENT 102,1
+Microsoft-Windows-Security-SPP 1014,Service Control Manager 7009,1
+Microsoft-Windows-Security-SPP 1014,Microsoft-Windows-Winlogon 1002,1
+Sysmon 3,Application Error 1000,1
+Sysmon 26,Sysmon 11,1
+Sysmon 255,Windows Error Reporting 1001,1
+Sysmon 255,Sysmon 13,1
+Sysmon 255,Microsoft-Windows-DistributedCOM 10001,1
+Sysmon 255,Microsoft-Windows-DNS-Client 1014,1
+Microsoft-Windows-Security-SPP 16384,Security 4625,1
+Microsoft-Windows-DistributedCOM 10016,Microsoft-Windows-WindowsUpdateClient 20,1
+Microsoft-Windows-DistributedCOM 10016,Microsoft-Windows-WMI 10,1
+Microsoft-Windows-Search 1003,Microsoft-Windows-WMI 10,1
+Microsoft-Windows-Search 1003,Microsoft-Windows-Security-SPP 8198,1
+Microsoft-Windows-PerfNet 2002,Sysmon 11,1
+Microsoft-Windows-Eventlog 23,Sysmon 11,1
+Microsoft-Windows-Eventlog 104,Windows Error Reporting 1001,1
+Sysmon 7,Microsoft-Windows-Search 1008,1
+Sysmon 7,Application Hang 1002,1
+Sysmon 7,.NET Runtime 1023,1
+Sysmon 3,VSS 8224,1
+Sysmon 3,Sysmon 10,1
+Microsoft-Windows-Security-SPP 1014,Application Error 1000,1
+Microsoft-Windows-Search 3100,Sysmon 7,1
+Microsoft-Windows-Search 1003,VSS 8224,1
+Microsoft-Windows-Search 1003,Sysmon 255,1
+Microsoft-Windows-DistributedCOM 10001,MsiInstaller 1040,1
+Microsoft-Windows-DistributedCOM 10010,Service Control Manager 7011,1
+Microsoft-Windows-DistributedCOM 10010,Microsoft-Windows-Security-SPP 8200,1
+Microsoft-Windows-DistributedCOM 10010,Microsoft-Windows-Security-SPP 16384,1
+Microsoft-Windows-DistributedCOM 10010,Microsoft-Windows-DistributedCOM 10001,1
+Microsoft-Windows-DistributedCOM 10010,Application Hang 1002,1
+Sysmon 7,Service Control Manager 7034,1
+Sysmon 7,Service Control Manager 7009,1
+Sysmon 7,Security 5061,1
+Sysmon 7,MsiInstaller 11707,1
+Sysmon 7,Microsoft-Windows-Winlogon 6000,1
+Sysmon 7,Microsoft-Windows-WindowsUpdateClient 20,1
+Microsoft-Windows-Eventlog 104,Security 4624,1
+Microsoft-Windows-Eventlog 104,Microsoft-Windows-Eventlog 1102,1
+Microsoft-Windows-Eventlog 104,Microsoft-Windows-DNS-Client 1014,1
+Microsoft-Windows-DistributedCOM 10016,VSS 8224,1
+ESENT 326,Microsoft-Windows-Winlogon 6000,1
+ESENT 326,Microsoft-Windows-TPM-WMI 1796,1
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-Winlogon 6003,1
+Microsoft-Windows-DNS-Client 1014,Microsoft-Windows-WinRM 10142,1
+Microsoft-Windows-DNS-Client 1014,ESENT 326,1
+Microsoft-Windows-DNS-Client 1014,ESENT 301,1
+Microsoft-Windows-DNS-Client 1014,ESENT 102,1
+VSS 8217,Sysmon 11,1
+Sysmon 8,Microsoft-Windows-DNS-Client 1014,1
+Microsoft-Windows-DNS-Client 1014,Sysmon 8,1
+Microsoft-Windows-DNS-Client 1014,Security 4733,1
+Microsoft-Windows-DNS-Client 1014,Security 4722,1
+Microsoft-Windows-DNS-Client 1014,Security 4634,1
+Microsoft-Windows-DistributedCOM 10010,Application Error 1000,1
+Microsoft-Windows-DistributedCOM 10005,Sysmon 7,1
+Microsoft-Windows-DistributedCOM 10001,Service Control Manager 7040,1
+Windows Error Reporting 1001,Service Control Manager 7024,1
+.NET Runtime 1026,.NET Runtime 1026,1
+.NET Runtime 1026,Sysmon 11,1
+Application Error 1000,.NET Runtime 1026,1
+Windows Error Reporting 1001,Sysmon 255,1
+Windows Error Reporting 1001,Microsoft-Windows-WinRM 10142,1
+Volsnap 36,VSS 8224,1
+Application Hang 1002,Microsoft-Windows-DistributedCOM 10001,1
+Application Hang 1002,ESENT 102,1
+Application Error 1000,Service Control Manager 7045,1
+Application Error 1000,Service Control Manager 7023,1
+Application Hang 1002,Sysmon 13,1
+Application Hang 1002,Service Control Manager 7009,1
+ESENT 326,Microsoft-Windows-DNS-Client 1014,1
+ESENT 301,Sysmon 1,1
+ESENT 301,Service Control Manager 7040,1
+Service Control Manager 7034,Sysmon 7,1
+Service Control Manager 7034,Security 4624,1
+Service Control Manager 7034,Microsoft-Windows-Security-SPP 16384,1
+Service Control Manager 7034,Microsoft-Windows-Search 1003,1
+Service Control Manager 7031,Sysmon 7,1
+Service Control Manager 7031,Security 4624,1
+Service Control Manager 7045,Sysmon 10,1
+Service Control Manager 7045,Service Control Manager 7030,1
+Service Control Manager 7040,Volsnap 36,1
+Service Control Manager 7040,Sysmon 13,1
+Service Control Manager 7040,Security 5061,1
+Service Control Manager 7040,MsiInstaller 1040,1
+Service Control Manager 7040,Microsoft-Windows-Winlogon 6003,1
+Service Control Manager 7040,Microsoft-Windows-WMI 10,1
+Service Control Manager 7040,Microsoft-Windows-TPM-WMI 1796,1
+Windows Error Reporting 1001,Service Control Manager 7031,1

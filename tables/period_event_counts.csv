@@ -1,0 +1,647 @@
+﻿source_file,event_key,event,alert_rows,period_total,percent_of_period
+01-03-December.csv,Application Error | Application | 1000,Application Error 1000,21,7509,0.2796644027167399
+01-03-December.csv,Application Hang | Application | 1002,Application Hang 1002,4,7509,0.05326941004128379
+01-03-December.csv,ESENT | Application | 102,ESENT 102,13,7509,0.17312558263417233
+01-03-December.csv,ESENT | Application | 300,ESENT 300,8,7509,0.10653882008256758
+01-03-December.csv,ESENT | Application | 301,ESENT 301,9,7509,0.11985617259288853
+01-03-December.csv,ESENT | Application | 302,ESENT 302,8,7509,0.10653882008256758
+01-03-December.csv,ESENT | Application | 326,ESENT 326,14,7509,0.18644293514449328
+01-03-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,370,7509,4.927420428818751
+01-03-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,19,7509,0.253029697696098
+01-03-December.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,44,7509,0.5859635104541218
+01-03-December.csv,Microsoft-Windows-Eventlog | Security | 1102,Microsoft-Windows-Eventlog 1102,3,7509,0.03995205753096284
+01-03-December.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,28,7509,0.37288587028898657
+01-03-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,9,7509,0.11985617259288853
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,6,7509,0.07990411506192568
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,194,7509,2.583566387002264
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,3,7509,0.03995205753096284
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,6,7509,0.07990411506192568
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,3,7509,0.03995205753096284
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4719,Security 4719,45,7509,0.5992808629644427
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4722,Security 4722,1,7509,0.013317352510320948
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4738,Security 4738,5,7509,0.06658676255160474
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 4776,Security 4776,2,7509,0.026634705020641896
+01-03-December.csv,Microsoft-Windows-Security-Auditing | Security | 5061,Security 5061,6,7509,0.07990411506192568
+01-03-December.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,105,7509,1.3983220135836996
+01-03-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,135,7509,1.797842588893328
+01-03-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,70,7509,0.9322146757224664
+01-03-December.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,114,7509,1.5181781861765882
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2203,7509,29.33812758023705
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,12,7509,0.15980823012385137
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,2969,7509,39.5392196031429
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,115,7509,1.5314955386869091
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 20,Sysmon 20,2,7509,0.026634705020641896
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,69,7509,0.9188973232121455
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,449,7509,5.979491277134105
+01-03-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 8,Sysmon 8,6,7509,0.07990411506192568
+01-03-December.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,8,7509,0.10653882008256758
+01-03-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,4,7509,0.05326941004128379
+01-03-December.csv,Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,1,7509,0.013317352510320948
+01-03-December.csv,Microsoft-Windows-WinRM | System | 10142,Microsoft-Windows-WinRM 10142,1,7509,0.013317352510320948
+01-03-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,5,7509,0.06658676255160474
+01-03-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,14,7509,0.18644293514449328
+01-03-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,6,7509,0.07990411506192568
+01-03-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,72,7509,0.9588493807431082
+01-03-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,25,7509,0.3329338127580237
+01-03-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,27,7509,0.3595685177786656
+01-03-December.csv,Service Control Manager | System | 7034,Service Control Manager 7034,1,7509,0.013317352510320948
+01-03-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,97,7509,1.291783193501132
+01-03-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,6,7509,0.07990411506192568
+01-03-December.csv,VSS | Application | 8224,VSS 8224,34,7509,0.45278998535091225
+01-03-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,138,7509,1.837794646424291
+03-04-December.csv,Application Error | Application | 1000,Application Error 1000,93,6833,1.3610420020488805
+03-04-December.csv,Application Hang | Application | 1002,Application Hang 1002,20,6833,0.2926972047416947
+03-04-December.csv,ESENT | Application | 102,ESENT 102,7,6833,0.10244402165959315
+03-04-December.csv,ESENT | Application | 300,ESENT 300,3,6833,0.04390458071125421
+03-04-December.csv,ESENT | Application | 301,ESENT 301,4,6833,0.05853944094833894
+03-04-December.csv,ESENT | Application | 302,ESENT 302,3,6833,0.04390458071125421
+03-04-December.csv,ESENT | Application | 326,ESENT 326,6,6833,0.08780916142250841
+03-04-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,413,6833,6.044197277915996
+03-04-December.csv,Microsoft-Windows-DistributedCOM | System | 10001,Microsoft-Windows-DistributedCOM 10001,10,6833,0.14634860237084735
+03-04-December.csv,Microsoft-Windows-DistributedCOM | System | 10005,Microsoft-Windows-DistributedCOM 10005,3,6833,0.04390458071125421
+03-04-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,11,6833,0.1609834626079321
+03-04-December.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,21,6833,0.30733206497877946
+03-04-December.csv,Microsoft-Windows-Eventlog | Security | 1102,Microsoft-Windows-Eventlog 1102,2,6833,0.02926972047416947
+03-04-December.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,20,6833,0.2926972047416947
+03-04-December.csv,Microsoft-Windows-MSDTC 2 | Application | 4104,Microsoft-Windows-MSDTC 2 4104,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-MSDTC Client 2 | Application | 4104,Microsoft-Windows-MSDTC Client 2 4104,4,6833,0.05853944094833894
+03-04-December.csv,Microsoft-Windows-PerfNet | Application | 2002,Microsoft-Windows-PerfNet 2002,2,6833,0.02926972047416947
+03-04-December.csv,Microsoft-Windows-Perflib | Application | 1008,Microsoft-Windows-Perflib 1008,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,6,6833,0.08780916142250841
+03-04-December.csv,Microsoft-Windows-Search | Application | 1008,Microsoft-Windows-Search 1008,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Search | Application | 1010,Microsoft-Windows-Search 1010,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Search | Application | 3100,Microsoft-Windows-Search 3100,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,131,6833,1.9171666910581004
+03-04-December.csv,Microsoft-Windows-Security-Auditing | Security | 5061,Security 5061,3,6833,0.04390458071125421
+03-04-December.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,155,6833,2.268403336748134
+03-04-December.csv,Microsoft-Windows-Security-SPP | Application | 1016,Microsoft-Windows-Security-SPP 1016,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,197,6833,2.883067466705693
+03-04-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,140,6833,2.048880433191863
+03-04-December.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,154,6833,2.2537684765110493
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2108,6833,30.850285379774622
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,4,6833,0.05853944094833894
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,2064,6833,30.206351529342896
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,77,6833,1.1268842382555246
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 20,Sysmon 20,2,6833,0.02926972047416947
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,40,6833,0.5853944094833894
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,204,6833,2.9855114883652862
+03-04-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 8,Sysmon 8,4,6833,0.05853944094833894
+03-04-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,2,6833,0.02926972047416947
+03-04-December.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,8,6833,0.11707888189667788
+03-04-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,4,6833,0.05853944094833894
+03-04-December.csv,Microsoft-Windows-WinRM | System | 10142,Microsoft-Windows-WinRM 10142,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-WindowsUpdateClient | System | 20,Microsoft-Windows-WindowsUpdateClient 20,1,6833,0.014634860237084735
+03-04-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,14,6833,0.2048880433191863
+03-04-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,4,6833,0.05853944094833894
+03-04-December.csv,MsiInstaller | Application | 1033,MsiInstaller 1033,2,6833,0.02926972047416947
+03-04-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,96,6833,1.4049465827601346
+03-04-December.csv,MsiInstaller | Application | 1040,MsiInstaller 1040,2,6833,0.02926972047416947
+03-04-December.csv,MsiInstaller | Application | 11707,MsiInstaller 11707,2,6833,0.02926972047416947
+03-04-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,34,6833,0.497585248060881
+03-04-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,44,6833,0.6439338504317283
+03-04-December.csv,Service Control Manager | System | 7011,Service Control Manager 7011,1,6833,0.014634860237084735
+03-04-December.csv,Service Control Manager | System | 7030,Service Control Manager 7030,1,6833,0.014634860237084735
+03-04-December.csv,Service Control Manager | System | 7031,Service Control Manager 7031,1,6833,0.014634860237084735
+03-04-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,76,6833,1.11224937801844
+03-04-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,3,6833,0.04390458071125421
+03-04-December.csv,VSS | Application | 8217,VSS 8217,1,6833,0.014634860237084735
+03-04-December.csv,VSS | Application | 8224,VSS 8224,17,6833,0.2487926240304405
+03-04-December.csv,Volsnap | System | 36,Volsnap 36,2,6833,0.02926972047416947
+03-04-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,598,6833,8.751646421776671
+04-07-December.csv,Application Error | Application | 1000,Application Error 1000,76,6367,1.193654782472122
+04-07-December.csv,Application Hang | Application | 1002,Application Hang 1002,22,6367,0.3455316475577195
+04-07-December.csv,ESENT | Application | 102,ESENT 102,12,6367,0.18847180775875608
+04-07-December.csv,ESENT | Application | 300,ESENT 300,11,6367,0.17276582377885974
+04-07-December.csv,ESENT | Application | 301,ESENT 301,15,6367,0.23558975969844512
+04-07-December.csv,ESENT | Application | 302,ESENT 302,11,6367,0.17276582377885974
+04-07-December.csv,ESENT | Application | 326,ESENT 326,11,6367,0.17276582377885974
+04-07-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,512,6367,8.041463797706927
+04-07-December.csv,Microsoft-Windows-DistributedCOM | System | 10005,Microsoft-Windows-DistributedCOM 10005,28,6367,0.43976755143709756
+04-07-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,22,6367,0.3455316475577195
+04-07-December.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,33,6367,0.5182974713365792
+04-07-December.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,3,6367,0.04711795193968902
+04-07-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,6,6367,0.09423590387937804
+04-07-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,12,6367,0.18847180775875608
+04-07-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,267,6367,4.193497722632323
+04-07-December.csv,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,1,6367,0.01570598397989634
+04-07-December.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,67,6367,1.0523009266530547
+04-07-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,143,6367,2.2459557091251767
+04-07-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,68,6367,1.068006910632951
+04-07-December.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,69,6367,1.0837128946128476
+04-07-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,1659,6367,26.05622742264803
+04-07-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,10,6367,0.1570598397989634
+04-07-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,2017,6367,31.67896968745092
+04-07-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,94,6367,1.476362494110256
+04-07-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,54,6367,0.8481231349144024
+04-07-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,315,6367,4.947384953667347
+04-07-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,7,6367,0.10994188785927439
+04-07-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,4,6367,0.06282393591958536
+04-07-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,3,6367,0.04711795193968902
+04-07-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,7,6367,0.10994188785927439
+04-07-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,7,6367,0.10994188785927439
+04-07-December.csv,MsiInstaller | Application | 1033,MsiInstaller 1033,1,6367,0.01570598397989634
+04-07-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,58,6367,0.9109470708339877
+04-07-December.csv,MsiInstaller | Application | 1040,MsiInstaller 1040,1,6367,0.01570598397989634
+04-07-December.csv,MsiInstaller | Application | 11707,MsiInstaller 11707,1,6367,0.01570598397989634
+04-07-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,60,6367,0.9423590387937805
+04-07-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,82,6367,1.2878906863514998
+04-07-December.csv,Service Control Manager | System | 7011,Service Control Manager 7011,9,6367,0.14135385581906706
+04-07-December.csv,Service Control Manager | System | 7024,Service Control Manager 7024,1,6367,0.01570598397989634
+04-07-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,71,6367,1.1151248625726402
+04-07-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,6,6367,0.09423590387937804
+04-07-December.csv,VSS | Application | 8224,VSS 8224,14,6367,0.21988377571854878
+04-07-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,497,6367,7.805874038008481
+07-10-December.csv,Application Error | Application | 1000,Application Error 1000,243,7793,3.1181829847298856
+07-10-December.csv,Application Hang | Application | 1002,Application Hang 1002,83,7793,1.065058385730784
+07-10-December.csv,ESENT | Application | 102,ESENT 102,7,7793,0.08982420120621071
+07-10-December.csv,ESENT | Application | 300,ESENT 300,6,7793,0.07699217246246631
+07-10-December.csv,ESENT | Application | 301,ESENT 301,6,7793,0.07699217246246631
+07-10-December.csv,ESENT | Application | 302,ESENT 302,6,7793,0.07699217246246631
+07-10-December.csv,ESENT | Application | 326,ESENT 326,8,7793,0.10265622994995509
+07-10-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,708,7793,9.085076350571025
+07-10-December.csv,Microsoft-Windows-DistributedCOM | System | 10001,Microsoft-Windows-DistributedCOM 10001,13,7793,0.16681637366867702
+07-10-December.csv,Microsoft-Windows-DistributedCOM | System | 10005,Microsoft-Windows-DistributedCOM 10005,6,7793,0.07699217246246631
+07-10-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,16,7793,0.20531245989991018
+07-10-December.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,43,7793,0.5517772359810086
+07-10-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,5,7793,0.06416014371872193
+07-10-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,7,7793,0.08982420120621071
+07-10-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,270,7793,3.4646477608109842
+07-10-December.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,22,7793,0.2823046323623765
+07-10-December.csv,Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,4,7793,0.051328114974977544
+07-10-December.csv,Microsoft-Windows-Security-Auditing | Security | 5379,Security 5379,1,7793,0.012832028743744386
+07-10-December.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,77,7793,0.9880662132683177
+07-10-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,212,7793,2.7203900936738097
+07-10-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,67,7793,0.8597459258308738
+07-10-December.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,83,7793,1.065058385730784
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2506,7793,32.15706403182343
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,17,7793,0.21814448864365457
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,1954,7793,25.073784165276532
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,94,7793,1.2062107019119723
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 17,Sysmon 17,1,7793,0.012832028743744386
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,2,7793,0.025664057487488772
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,214,7793,2.7460541511612986
+07-10-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,241,7793,3.092518927242397
+07-10-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,10,7793,0.12832028743744386
+07-10-December.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,2,7793,0.025664057487488772
+07-10-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,4,7793,0.051328114974977544
+07-10-December.csv,Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,1,7793,0.012832028743744386
+07-10-December.csv,Microsoft-Windows-WindowsUpdateClient | System | 20,Microsoft-Windows-WindowsUpdateClient 20,4,7793,0.051328114974977544
+07-10-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,1,7793,0.012832028743744386
+07-10-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,16,7793,0.20531245989991018
+07-10-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,6,7793,0.07699217246246631
+07-10-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,64,7793,0.8212498395996407
+07-10-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,20,7793,0.25664057487488773
+07-10-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,26,7793,0.33363274733735404
+07-10-December.csv,Service Control Manager | System | 7011,Service Control Manager 7011,1,7793,0.012832028743744386
+07-10-December.csv,Service Control Manager | System | 7031,Service Control Manager 7031,1,7793,0.012832028743744386
+07-10-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,76,7793,0.9752341845245733
+07-10-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,7,7793,0.08982420120621071
+07-10-December.csv,VSS | Application | 8224,VSS 8224,18,7793,0.23097651738739894
+07-10-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,614,7793,7.878865648659053
+1-11-November.csv,Application Error | Application | 1000,Application Error 1000,3,6583,0.0455719276925414
+1-11-November.csv,ESENT | Application | 102,ESENT 102,7,6583,0.10633449794926325
+1-11-November.csv,ESENT | Application | 300,ESENT 300,5,6583,0.07595321282090232
+1-11-November.csv,ESENT | Application | 301,ESENT 301,12,6583,0.1822877107701656
+1-11-November.csv,ESENT | Application | 302,ESENT 302,5,6583,0.07595321282090232
+1-11-November.csv,ESENT | Application | 326,ESENT 326,6,6583,0.0911438553850828
+1-11-November.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,269,6583,4.086282849764545
+1-11-November.csv,Microsoft-Windows-DistributedCOM | System | 10005,Microsoft-Windows-DistributedCOM 10005,3,6583,0.0455719276925414
+1-11-November.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,13,6583,0.19747835333434605
+1-11-November.csv,Microsoft-Windows-Eventlog | Security | 1102,Microsoft-Windows-Eventlog 1102,1,6583,0.015190642564180465
+1-11-November.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,10,6583,0.15190642564180465
+1-11-November.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,6,6583,0.0911438553850828
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,22,6583,0.3341941364119702
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,415,6583,6.3041166641348925
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,14,6583,0.2126689958985265
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,12,6583,0.1822877107701656
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4719,Security 4719,33,6583,0.5012912046179553
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4720,Security 4720,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4722,Security 4722,5,6583,0.07595321282090232
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4725,Security 4725,1,6583,0.015190642564180465
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4726,Security 4726,1,6583,0.015190642564180465
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4728,Security 4728,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4729,Security 4729,1,6583,0.015190642564180465
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4732,Security 4732,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4733,Security 4733,1,6583,0.015190642564180465
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4738,Security 4738,15,6583,0.22785963846270696
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4776,Security 4776,8,6583,0.12152514051344372
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 4781,Security 4781,1,6583,0.015190642564180465
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 5061,Security 5061,3,6583,0.0455719276925414
+1-11-November.csv,Microsoft-Windows-Security-Auditing | Security | 6281,Security 6281,4,6583,0.06076257025672186
+1-11-November.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,82,6583,1.245632690262798
+1-11-November.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,147,6583,2.2330244569345283
+1-11-November.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,81,6583,1.2304420476986178
+1-11-November.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,85,6583,1.2912046179553396
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,1873,6583,28.45207352271001
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,773,6583,11.7423667021115
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,1972,6583,29.955947136563875
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,78,6583,1.1848701200060763
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 20,Sysmon 20,4,6583,0.06076257025672186
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,40,6583,0.6076257025672186
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,4,6583,0.06076257025672186
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,235,6583,3.5698010025824094
+1-11-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 8,Sysmon 8,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,4,6583,0.06076257025672186
+1-11-November.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-WindowsUpdateClient | System | 20,Microsoft-Windows-WindowsUpdateClient 20,2,6583,0.03038128512836093
+1-11-November.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,8,6583,0.12152514051344372
+1-11-November.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,4,6583,0.06076257025672186
+1-11-November.csv,MsiInstaller | Application | 1033,MsiInstaller 1033,4,6583,0.06076257025672186
+1-11-November.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,34,6583,0.5164818471821359
+1-11-November.csv,MsiInstaller | Application | 1040,MsiInstaller 1040,6,6583,0.0911438553850828
+1-11-November.csv,MsiInstaller | Application | 11707,MsiInstaller 11707,4,6583,0.06076257025672186
+1-11-November.csv,Service Control Manager | System | 7000,Service Control Manager 7000,19,6583,0.28862220871942884
+1-11-November.csv,Service Control Manager | System | 7009,Service Control Manager 7009,19,6583,0.28862220871942884
+1-11-November.csv,Service Control Manager | System | 7023,Service Control Manager 7023,1,6583,0.015190642564180465
+1-11-November.csv,Service Control Manager | System | 7034,Service Control Manager 7034,3,6583,0.0455719276925414
+1-11-November.csv,Service Control Manager | System | 7040,Service Control Manager 7040,77,6583,1.1696794774418957
+1-11-November.csv,Service Control Manager | System | 7045,Service Control Manager 7045,20,6583,0.3038128512836093
+1-11-November.csv,VSS | Application | 8224,VSS 8224,16,6583,0.24305028102688744
+1-11-November.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,96,6583,1.4583016861613247
+10-December-P1.csv,Application Error | Application | 1000,Application Error 1000,292,8899,3.2812675581526016
+10-December-P1.csv,Application Hang | Application | 1002,Application Hang 1002,15,8899,0.16855826497359253
+10-December-P1.csv,ESENT | Application | 102,ESENT 102,2,8899,0.022474435329812338
+10-December-P1.csv,ESENT | Application | 300,ESENT 300,2,8899,0.022474435329812338
+10-December-P1.csv,ESENT | Application | 301,ESENT 301,3,8899,0.03371165299471851
+10-December-P1.csv,ESENT | Application | 302,ESENT 302,2,8899,0.022474435329812338
+10-December-P1.csv,ESENT | Application | 326,ESENT 326,2,8899,0.022474435329812338
+10-December-P1.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,145,8899,1.6293965614113946
+10-December-P1.csv,Microsoft-Windows-DistributedCOM | System | 10001,Microsoft-Windows-DistributedCOM 10001,101,8899,1.134958984155523
+10-December-P1.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,26,8899,0.2921676592875604
+10-December-P1.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,6,8899,0.06742330598943702
+10-December-P1.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,2,8899,0.022474435329812338
+10-December-P1.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,18,8899,0.20226991796831104
+10-December-P1.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,24,8899,0.2696932239577481
+10-December-P1.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,12,8899,0.13484661197887404
+10-December-P1.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,20,8899,0.2247443532981234
+10-December-P1.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2751,8899,30.913585796156873
+10-December-P1.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,5,8899,0.05618608832453085
+10-December-P1.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,2140,8899,24.0476458028992
+10-December-P1.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,24,8899,0.2696932239577481
+10-December-P1.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,55,8899,0.6180469715698393
+10-December-P1.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,125,8899,1.404652208113271
+10-December-P1.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,3,8899,0.03371165299471851
+10-December-P1.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,112,8899,1.258568378469491
+10-December-P1.csv,MsiInstaller | Application | 1040,MsiInstaller 1040,4,8899,0.044948870659624676
+10-December-P1.csv,Service Control Manager | System | 7000,Service Control Manager 7000,12,8899,0.13484661197887404
+10-December-P1.csv,Service Control Manager | System | 7009,Service Control Manager 7009,12,8899,0.13484661197887404
+10-December-P1.csv,Service Control Manager | System | 7040,Service Control Manager 7040,6,8899,0.06742330598943702
+10-December-P1.csv,Service Control Manager | System | 7045,Service Control Manager 7045,3,8899,0.03371165299471851
+10-December-P1.csv,VSS | Application | 8224,VSS 8224,2,8899,0.022474435329812338
+10-December-P1.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,2973,8899,33.40824811776604
+10-December-P2.csv,Application Error | Application | 1000,Application Error 1000,10,1148,0.8710801393728222
+10-December-P2.csv,ESENT | Application | 102,ESENT 102,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,64,1148,5.574912891986063
+10-December-P2.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-MSDTC 2 | Application | 4104,Microsoft-Windows-MSDTC 2 4104,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-MSDTC Client 2 | Application | 4104,Microsoft-Windows-MSDTC Client 2 4104,4,1148,0.34843205574912894
+10-December-P2.csv,Microsoft-Windows-PerfNet | Application | 2002,Microsoft-Windows-PerfNet 2002,2,1148,0.17421602787456447
+10-December-P2.csv,Microsoft-Windows-Perflib | Application | 1008,Microsoft-Windows-Perflib 1008,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-Search | Application | 1008,Microsoft-Windows-Search 1008,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-Search | Application | 1010,Microsoft-Windows-Search 1010,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,74,1148,6.445993031358885
+10-December-P2.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,2,1148,0.17421602787456447
+10-December-P2.csv,Microsoft-Windows-Security-Auditing | Security | 5061,Security 5061,3,1148,0.2613240418118467
+10-December-P2.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,28,1148,2.4390243902439024
+10-December-P2.csv,Microsoft-Windows-Security-SPP | Application | 1016,Microsoft-Windows-Security-SPP 1016,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,39,1148,3.397212543554007
+10-December-P2.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,36,1148,3.1358885017421603
+10-December-P2.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,26,1148,2.264808362369338
+10-December-P2.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,178,1148,15.505226480836237
+10-December-P2.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,9,1148,0.7839721254355401
+10-December-P2.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,429,1148,37.36933797909408
+10-December-P2.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,33,1148,2.8745644599303137
+10-December-P2.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,129,1148,11.236933797909408
+10-December-P2.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,2,1148,0.17421602787456447
+10-December-P2.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,1,1148,0.08710801393728224
+10-December-P2.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,3,1148,0.2613240418118467
+10-December-P2.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,1,1148,0.08710801393728224
+10-December-P2.csv,Service Control Manager | System | 7023,Service Control Manager 7023,1,1148,0.08710801393728224
+10-December-P2.csv,Service Control Manager | System | 7030,Service Control Manager 7030,1,1148,0.08710801393728224
+10-December-P2.csv,Service Control Manager | System | 7040,Service Control Manager 7040,19,1148,1.6550522648083623
+10-December-P2.csv,Service Control Manager | System | 7045,Service Control Manager 7045,3,1148,0.2613240418118467
+10-December-P2.csv,VSS | Application | 8224,VSS 8224,4,1148,0.34843205574912894
+10-December-P2.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,37,1148,3.2229965156794425
+11-12-December.csv,Application Error | Application | 1000,Application Error 1000,423,9469,4.467208786566691
+11-12-December.csv,Application Hang | Application | 1002,Application Hang 1002,48,9469,0.5069173091139508
+11-12-December.csv,ESENT | Application | 102,ESENT 102,2,9469,0.021121554546414616
+11-12-December.csv,ESENT | Application | 300,ESENT 300,1,9469,0.010560777273207308
+11-12-December.csv,ESENT | Application | 301,ESENT 301,2,9469,0.021121554546414616
+11-12-December.csv,ESENT | Application | 302,ESENT 302,1,9469,0.010560777273207308
+11-12-December.csv,ESENT | Application | 326,ESENT 326,1,9469,0.010560777273207308
+11-12-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,188,9469,1.9854261273629739
+11-12-December.csv,Microsoft-Windows-DistributedCOM | System | 10001,Microsoft-Windows-DistributedCOM 10001,70,9469,0.7392544091245116
+11-12-December.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,12,9469,0.1267293272784877
+11-12-December.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,2,9469,0.021121554546414616
+11-12-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,1,9469,0.010560777273207308
+11-12-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,3,9469,0.03168233181962193
+11-12-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,191,9469,2.017108459182596
+11-12-December.csv,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,8,9469,0.08448621818565846
+11-12-December.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,46,9469,0.48579575456753615
+11-12-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,92,9469,0.9715915091350723
+11-12-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,49,9469,0.5174780863871581
+11-12-December.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,46,9469,0.48579575456753615
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2429,9469,25.65212799662055
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,53,9469,0.5597211954799873
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,2391,9469,25.250818460238673
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,48,9469,0.5069173091139508
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,5,9469,0.05280388636603654
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 26,Sysmon 26,1,9469,0.010560777273207308
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,14,9469,0.1478508818249023
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,385,9469,4.065899250184813
+11-12-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 8,Sysmon 8,3,9469,0.03168233181962193
+11-12-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,1,9469,0.010560777273207308
+11-12-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,1,9469,0.010560777273207308
+11-12-December.csv,Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,1,9469,0.010560777273207308
+11-12-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,8,9469,0.08448621818565846
+11-12-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,2,9469,0.021121554546414616
+11-12-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,2,9469,0.021121554546414616
+11-12-December.csv,MsiInstaller | Application | 1033,MsiInstaller 1033,1,9469,0.010560777273207308
+11-12-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,132,9469,1.3940226000633646
+11-12-December.csv,MsiInstaller | Application | 1040,MsiInstaller 1040,1,9469,0.010560777273207308
+11-12-December.csv,MsiInstaller | Application | 11707,MsiInstaller 11707,1,9469,0.010560777273207308
+11-12-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,9,9469,0.09504699545886577
+11-12-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,9,9469,0.09504699545886577
+11-12-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,12,9469,0.1267293272784877
+11-12-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,3,9469,0.03168233181962193
+11-12-December.csv,VSS | Application | 8224,VSS 8224,5,9469,0.05280388636603654
+11-12-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,2766,9469,29.211109937691415
+11-16-November.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,77,6395,1.204065676309617
+11-16-November.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,2,6395,0.03127443315089914
+11-16-November.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,3,6395,0.04691164972634871
+11-16-November.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,28,6395,0.43784206411258797
+11-16-November.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,28,6395,0.43784206411258797
+11-16-November.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,21,6395,0.328381548084441
+11-16-November.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,19,6395,0.2971071149335418
+11-16-November.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,29,6395,0.45347928068803756
+11-16-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,82,6395,1.2822517591868647
+11-16-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,620,6395,9.695074276778733
+11-16-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,5437,6395,85.01954652071932
+11-16-November.csv,Microsoft-Windows-WinRM | System | 10142,Microsoft-Windows-WinRM 10142,1,6395,0.01563721657544957
+11-16-November.csv,Service Control Manager | System | 7040,Service Control Manager 7040,6,6395,0.09382329945269742
+11-16-November.csv,VSS | Application | 8224,VSS 8224,3,6395,0.04691164972634871
+11-16-November.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,39,6395,0.6098514464425332
+12-13-December.csv,Application Error | Application | 1000,Application Error 1000,152,6329,2.4016432295781325
+12-13-December.csv,Application Hang | Application | 1002,Application Hang 1002,8,6329,0.12640227524095435
+12-13-December.csv,ESENT | Application | 102,ESENT 102,7,6329,0.11060199083583505
+12-13-December.csv,ESENT | Application | 300,ESENT 300,5,6329,0.07900142202559646
+12-13-December.csv,ESENT | Application | 301,ESENT 301,7,6329,0.11060199083583505
+12-13-December.csv,ESENT | Application | 302,ESENT 302,6,6329,0.09480170643071575
+12-13-December.csv,ESENT | Application | 326,ESENT 326,7,6329,0.11060199083583505
+12-13-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,179,6329,2.8282509085163534
+12-13-December.csv,Microsoft-Windows-DistributedCOM | System | 10001,Microsoft-Windows-DistributedCOM 10001,36,6329,0.5688102385842945
+12-13-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,7,6329,0.11060199083583505
+12-13-December.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,8,6329,0.12640227524095435
+12-13-December.csv,Microsoft-Windows-MSDTC 2 | Application | 4104,Microsoft-Windows-MSDTC 2 4104,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-MSDTC Client 2 | Application | 4104,Microsoft-Windows-MSDTC Client 2 4104,4,6329,0.06320113762047717
+12-13-December.csv,Microsoft-Windows-PerfNet | Application | 2002,Microsoft-Windows-PerfNet 2002,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Perflib | Application | 1008,Microsoft-Windows-Perflib 1008,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,6,6329,0.09480170643071575
+12-13-December.csv,Microsoft-Windows-Search | Application | 1008,Microsoft-Windows-Search 1008,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Search | Application | 1010,Microsoft-Windows-Search 1010,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,329,6329,5.198293569284247
+12-13-December.csv,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,6,6329,0.09480170643071575
+12-13-December.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,2,6329,0.03160056881023859
+12-13-December.csv,Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,3,6329,0.04740085321535788
+12-13-December.csv,Microsoft-Windows-Security-Auditing | Security | 4672,Security 4672,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Security-Auditing | Security | 5061,Security 5061,3,6329,0.04740085321535788
+12-13-December.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,17,6329,0.26860483488702797
+12-13-December.csv,Microsoft-Windows-Security-SPP | Application | 1016,Microsoft-Windows-Security-SPP 1016,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,95,6329,1.5010270184863328
+12-13-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,46,6329,0.7268130826354874
+12-13-December.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,16,6329,0.2528045504819087
+12-13-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,532,6329,8.405751303523463
+12-13-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,695,6329,10.981197661557909
+12-13-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,766,6329,12.103017854321378
+12-13-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,95,6329,1.5010270184863328
+12-13-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 17,Sysmon 17,1,6329,0.015800284405119294
+12-13-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,2,6329,0.03160056881023859
+12-13-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,398,6329,6.2885131932374785
+12-13-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,9,6329,0.14220255964607362
+12-13-December.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,2,6329,0.03160056881023859
+12-13-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,7,6329,0.11060199083583505
+12-13-December.csv,Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,2,6329,0.03160056881023859
+12-13-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,4,6329,0.06320113762047717
+12-13-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,16,6329,0.2528045504819087
+12-13-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,8,6329,0.12640227524095435
+12-13-December.csv,MsiInstaller | Application | 1033,MsiInstaller 1033,2,6329,0.03160056881023859
+12-13-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,59,6329,0.9322167799020382
+12-13-December.csv,MsiInstaller | Application | 1040,MsiInstaller 1040,2,6329,0.03160056881023859
+12-13-December.csv,MsiInstaller | Application | 11707,MsiInstaller 11707,2,6329,0.03160056881023859
+12-13-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,2,6329,0.03160056881023859
+12-13-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,2,6329,0.03160056881023859
+12-13-December.csv,Service Control Manager | System | 7030,Service Control Manager 7030,1,6329,0.015800284405119294
+12-13-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,75,6329,1.185021330383947
+12-13-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,7,6329,0.11060199083583505
+12-13-December.csv,VSS | Application | 8224,VSS 8224,10,6329,0.15800284405119291
+12-13-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,2673,6329,42.234160214883865
+13-14-December.csv,Application Error | Application | 1000,Application Error 1000,443,9353,4.736448198439003
+13-14-December.csv,Application Hang | Application | 1002,Application Hang 1002,249,9353,2.662247407249011
+13-14-December.csv,ESENT | Application | 102,ESENT 102,3,9353,0.03207526996685556
+13-14-December.csv,ESENT | Application | 300,ESENT 300,2,9353,0.021383513311237036
+13-14-December.csv,ESENT | Application | 301,ESENT 301,2,9353,0.021383513311237036
+13-14-December.csv,ESENT | Application | 302,ESENT 302,2,9353,0.021383513311237036
+13-14-December.csv,ESENT | Application | 326,ESENT 326,2,9353,0.021383513311237036
+13-14-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,208,9353,2.2238853843686517
+13-14-December.csv,Microsoft-Windows-DistributedCOM | System | 10005,Microsoft-Windows-DistributedCOM 10005,3,9353,0.03207526996685556
+13-14-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,1,9353,0.010691756655618518
+13-14-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,2,9353,0.021383513311237036
+13-14-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,2,9353,0.021383513311237036
+13-14-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,591,9353,6.318828183470544
+13-14-December.csv,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,34,9353,0.36351972629102963
+13-14-December.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,2,9353,0.021383513311237036
+13-14-December.csv,Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,1,9353,0.010691756655618518
+13-14-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,191,9353,2.042125521223137
+13-14-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,45,9353,0.4811290495028333
+13-14-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2071,9353,22.14262803378595
+13-14-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,62,9353,0.6628889126483481
+13-14-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,1573,9353,16.81813321928793
+13-14-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,39,9353,0.4169785095691222
+13-14-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,4,9353,0.04276702662247407
+13-14-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,304,9353,3.2502940233080295
+13-14-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 8,Sysmon 8,8,9353,0.08553405324494814
+13-14-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,8,9353,0.08553405324494814
+13-14-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,4,9353,0.04276702662247407
+13-14-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,2,9353,0.021383513311237036
+13-14-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,5,9353,0.05345878327809259
+13-14-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,3,9353,0.03207526996685556
+13-14-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,216,9353,2.3094194376136
+13-14-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,4,9353,0.04276702662247407
+13-14-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,4,9353,0.04276702662247407
+13-14-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,63,9353,0.6735806693039667
+13-14-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,17,9353,0.18175986314551482
+13-14-December.csv,VSS | Application | 8224,VSS 8224,6,9353,0.06415053993371111
+13-14-December.csv,VSS | Application | 8225,VSS 8225,1,9353,0.010691756655618518
+13-14-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,3176,9353,33.95701913824441
+14-17-December.csv,.NET Runtime | Application | 1026,.NET Runtime 1026,2,4403,0.04542357483533954
+14-17-December.csv,Application Error | Application | 1000,Application Error 1000,221,4403,5.019305019305019
+14-17-December.csv,Application Hang | Application | 1002,Application Hang 1002,83,4403,1.8850783556665909
+14-17-December.csv,ESENT | Application | 102,ESENT 102,5,4403,0.11355893708834885
+14-17-December.csv,ESENT | Application | 300,ESENT 300,5,4403,0.11355893708834885
+14-17-December.csv,ESENT | Application | 301,ESENT 301,8,4403,0.18169429934135817
+14-17-December.csv,ESENT | Application | 302,ESENT 302,5,4403,0.11355893708834885
+14-17-December.csv,ESENT | Application | 326,ESENT 326,5,4403,0.11355893708834885
+14-17-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,401,4403,9.107426754485578
+14-17-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,1,4403,0.02271178741766977
+14-17-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,4,4403,0.09084714967067908
+14-17-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,7,4403,0.1589825119236884
+14-17-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,539,4403,12.241653418124006
+14-17-December.csv,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,4,4403,0.09084714967067908
+14-17-December.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,4,4403,0.09084714967067908
+14-17-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,292,4403,6.631841925959573
+14-17-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,84,4403,1.9077901430842608
+14-17-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,689,4403,15.648421530774472
+14-17-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,58,4403,1.3172836702248467
+14-17-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,551,4403,12.514194867136043
+14-17-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,89,4403,2.0213490801726097
+14-17-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,329,4403,7.472178060413355
+14-17-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,8,4403,0.18169429934135817
+14-17-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,352,4403,7.994549171019759
+14-17-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,15,4403,0.34067681126504656
+14-17-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,5,4403,0.11355893708834885
+14-17-December.csv,Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,1,4403,0.02271178741766977
+14-17-December.csv,Microsoft-Windows-WindowsUpdateClient | System | 20,Microsoft-Windows-WindowsUpdateClient 20,1,4403,0.02271178741766977
+14-17-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,1,4403,0.02271178741766977
+14-17-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,8,4403,0.18169429934135817
+14-17-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,6,4403,0.13627072450601863
+14-17-December.csv,MsiInstaller | Application | 1035,MsiInstaller 1035,36,4403,0.8176243470361118
+14-17-December.csv,Service Control Manager | System | 7023,Service Control Manager 7023,1,4403,0.02271178741766977
+14-17-December.csv,Service Control Manager | System | 7034,Service Control Manager 7034,1,4403,0.02271178741766977
+14-17-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,63,4403,1.4308426073131955
+14-17-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,12,4403,0.27254144901203725
+14-17-December.csv,VSS | Application | 8224,VSS 8224,6,4403,0.13627072450601863
+14-17-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,501,4403,11.378605496252556
+22-December.csv,.NET Runtime | Application | 1023,.NET Runtime 1023,1,1137,0.08795074758135445
+22-December.csv,Application Error | Application | 1000,Application Error 1000,81,1137,7.124010554089709
+22-December.csv,Application Hang | Application | 1002,Application Hang 1002,56,1137,4.925241864555849
+22-December.csv,ESENT | Application | 102,ESENT 102,5,1137,0.4397537379067722
+22-December.csv,ESENT | Application | 300,ESENT 300,5,1137,0.4397537379067722
+22-December.csv,ESENT | Application | 301,ESENT 301,6,1137,0.5277044854881267
+22-December.csv,ESENT | Application | 302,ESENT 302,5,1137,0.4397537379067722
+22-December.csv,ESENT | Application | 326,ESENT 326,5,1137,0.4397537379067722
+22-December.csv,ESENT | Application | 482,ESENT 482,1,1137,0.08795074758135445
+22-December.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,35,1137,3.0782761653474053
+22-December.csv,Microsoft-Windows-DistributedCOM | System | 10010,Microsoft-Windows-DistributedCOM 10010,1,1137,0.08795074758135445
+22-December.csv,Microsoft-Windows-Eventlog | System | 23,Microsoft-Windows-Eventlog 23,1,1137,0.08795074758135445
+22-December.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,4,1137,0.3518029903254178
+22-December.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,2,1137,0.1759014951627089
+22-December.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,202,1137,17.766051011433596
+22-December.csv,Microsoft-Windows-Security-Auditing | Security | 4634,Security 4634,20,1137,1.7590149516270888
+22-December.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,57,1137,5.013192612137203
+22-December.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,11,1137,0.9674582233948988
+22-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,123,1137,10.817941952506596
+22-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,13,1137,1.1433597185576077
+22-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,74,1137,6.508355321020229
+22-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,63,1137,5.54089709762533
+22-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 2,Sysmon 2,1,1137,0.08795074758135445
+22-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,8,1137,0.7036059806508356
+22-December.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,130,1137,11.433597185576078
+22-December.csv,Microsoft-Windows-TPM-WMI | System | 1796,Microsoft-Windows-TPM-WMI 1796,9,1137,0.7915567282321899
+22-December.csv,Microsoft-Windows-WER-SystemErrorReporting | System | 1001,Microsoft-Windows-WER-SystemErrorReporting 1001,2,1137,0.1759014951627089
+22-December.csv,Microsoft-Windows-WMI | Application | 10,Microsoft-Windows-WMI 10,5,1137,0.4397537379067722
+22-December.csv,Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,1,1137,0.08795074758135445
+22-December.csv,Microsoft-Windows-WindowsUpdateClient | System | 20,Microsoft-Windows-WindowsUpdateClient 20,1,1137,0.08795074758135445
+22-December.csv,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,2,1137,0.1759014951627089
+22-December.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,5,1137,0.4397537379067722
+22-December.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,5,1137,0.4397537379067722
+22-December.csv,Service Control Manager | System | 7000,Service Control Manager 7000,1,1137,0.08795074758135445
+22-December.csv,Service Control Manager | System | 7009,Service Control Manager 7009,3,1137,0.2638522427440633
+22-December.csv,Service Control Manager | System | 7023,Service Control Manager 7023,1,1137,0.08795074758135445
+22-December.csv,Service Control Manager | System | 7031,Service Control Manager 7031,1,1137,0.08795074758135445
+22-December.csv,Service Control Manager | System | 7040,Service Control Manager 7040,36,1137,3.1662269129287597
+22-December.csv,Service Control Manager | System | 7045,Service Control Manager 7045,2,1137,0.1759014951627089
+22-December.csv,VSS | Application | 8224,VSS 8224,7,1137,0.6156552330694811
+22-December.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,146,1137,12.84080914687775
+23-30-November.csv,Application Error | Application | 1000,Application Error 1000,3,6732,0.044563279857397504
+23-30-November.csv,Application Hang | Application | 1002,Application Hang 1002,1,6732,0.014854426619132501
+23-30-November.csv,ESENT | Application | 102,ESENT 102,7,6732,0.10398098633392751
+23-30-November.csv,ESENT | Application | 300,ESENT 300,3,6732,0.044563279857397504
+23-30-November.csv,ESENT | Application | 301,ESENT 301,5,6732,0.07427213309566251
+23-30-November.csv,ESENT | Application | 302,ESENT 302,3,6732,0.044563279857397504
+23-30-November.csv,ESENT | Application | 326,ESENT 326,6,6732,0.08912655971479501
+23-30-November.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,289,6732,4.292929292929293
+23-30-November.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,22,6732,0.32679738562091504
+23-30-November.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,4,6732,0.059417706476530004
+23-30-November.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,5,6732,0.07427213309566251
+23-30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,5,6732,0.07427213309566251
+23-30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,180,6732,2.6737967914438503
+23-30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,3,6732,0.044563279857397504
+23-30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4722,Security 4722,1,6732,0.014854426619132501
+23-30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4738,Security 4738,6,6732,0.08912655971479501
+23-30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4781,Security 4781,1,6732,0.014854426619132501
+23-30-November.csv,Microsoft-Windows-Security-Auditing | Security | 5061,Security 5061,12,6732,0.17825311942959002
+23-30-November.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,116,6732,1.7231134878193701
+23-30-November.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,93,6732,1.3814616755793225
+23-30-November.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,79,6732,1.1734997029114675
+23-30-November.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,131,6732,1.9459298871063577
+23-30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,1257,6732,18.672014260249554
+23-30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,723,6732,10.739750445632799
+23-30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,2725,6732,40.47831253713607
+23-30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,80,6732,1.1883541295306002
+23-30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 255,Sysmon 255,20,6732,0.29708853238265004
+23-30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,2,6732,0.029708853238265002
+23-30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,588,6732,8.73440285204991
+23-30-November.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,5,6732,0.07427213309566251
+23-30-November.csv,Microsoft-Windows-WindowsUpdateClient | System | 20,Microsoft-Windows-WindowsUpdateClient 20,1,6732,0.014854426619132501
+23-30-November.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,12,6732,0.17825311942959002
+23-30-November.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,4,6732,0.059417706476530004
+23-30-November.csv,MsiInstaller | Application | 1033,MsiInstaller 1033,3,6732,0.044563279857397504
+23-30-November.csv,MsiInstaller | Application | 1040,MsiInstaller 1040,3,6732,0.044563279857397504
+23-30-November.csv,MsiInstaller | Application | 11707,MsiInstaller 11707,3,6732,0.044563279857397504
+23-30-November.csv,Service Control Manager | System | 7000,Service Control Manager 7000,11,6732,0.16339869281045752
+23-30-November.csv,Service Control Manager | System | 7009,Service Control Manager 7009,11,6732,0.16339869281045752
+23-30-November.csv,Service Control Manager | System | 7011,Service Control Manager 7011,1,6732,0.014854426619132501
+23-30-November.csv,Service Control Manager | System | 7023,Service Control Manager 7023,1,6732,0.014854426619132501
+23-30-November.csv,Service Control Manager | System | 7040,Service Control Manager 7040,38,6732,0.5644682115270351
+23-30-November.csv,Service Control Manager | System | 7045,Service Control Manager 7045,10,6732,0.14854426619132502
+23-30-November.csv,VSS | Application | 8224,VSS 8224,13,6732,0.19310754604872252
+23-30-November.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,245,6732,3.639334521687463
+23-30-November.csv,stornvme | System | 11,stornvme 11,1,6732,0.014854426619132501
+28-October-01-November.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,5,47,10.638297872340425
+28-October-01-November.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,4,47,8.51063829787234
+28-October-01-November.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,4,47,8.51063829787234
+28-October-01-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,26,47,55.319148936170215
+28-October-01-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,1,47,2.127659574468085
+28-October-01-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,7,47,14.893617021276595
+30-November.csv,ESENT | Application | 102,ESENT 102,3,1604,0.18703241895261846
+30-November.csv,ESENT | Application | 300,ESENT 300,2,1604,0.12468827930174564
+30-November.csv,ESENT | Application | 301,ESENT 301,2,1604,0.12468827930174564
+30-November.csv,ESENT | Application | 302,ESENT 302,2,1604,0.12468827930174564
+30-November.csv,ESENT | Application | 326,ESENT 326,3,1604,0.18703241895261846
+30-November.csv,Microsoft-Windows-DNS-Client | System | 1014,Microsoft-Windows-DNS-Client 1014,72,1604,4.488778054862843
+30-November.csv,Microsoft-Windows-DistributedCOM | System | 10016,Microsoft-Windows-DistributedCOM 10016,3,1604,0.18703241895261846
+30-November.csv,Microsoft-Windows-Eventlog | System | 104,Microsoft-Windows-Eventlog 104,1,1604,0.06234413965087282
+30-November.csv,Microsoft-Windows-Search | Application | 1003,Microsoft-Windows-Search 1003,1,1604,0.06234413965087282
+30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4616,Security 4616,3,1604,0.18703241895261846
+30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,57,1604,3.5536159600997506
+30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4647,Security 4647,1,1604,0.06234413965087282
+30-November.csv,Microsoft-Windows-Security-Auditing | Security | 4738,Security 4738,1,1604,0.06234413965087282
+30-November.csv,Microsoft-Windows-Security-SPP | Application | 1014,Microsoft-Windows-Security-SPP 1014,8,1604,0.49875311720698257
+30-November.csv,Microsoft-Windows-Security-SPP | Application | 16384,Microsoft-Windows-Security-SPP 16384,25,1604,1.5586034912718205
+30-November.csv,Microsoft-Windows-Security-SPP | Application | 8198,Microsoft-Windows-Security-SPP 8198,6,1604,0.3740648379052369
+30-November.csv,Microsoft-Windows-Security-SPP | Application | 8200,Microsoft-Windows-Security-SPP 8200,8,1604,0.49875311720698257
+30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,327,1604,20.38653366583541
+30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,3,1604,0.18703241895261846
+30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,734,1604,45.760598503740646
+30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 13,Sysmon 13,18,1604,1.1221945137157108
+30-November.csv,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,250,1604,15.586034912718205
+30-November.csv,Microsoft-Windows-User Profiles Service | Application | 1530,Microsoft-Windows-User Profiles Service 1530,2,1604,0.12468827930174564
+30-November.csv,Microsoft-Windows-Winlogon | Application | 6000,Microsoft-Windows-Winlogon 6000,3,1604,0.18703241895261846
+30-November.csv,Microsoft-Windows-Winlogon | Application | 6003,Microsoft-Windows-Winlogon 6003,1,1604,0.06234413965087282
+30-November.csv,Service Control Manager | System | 7000,Service Control Manager 7000,2,1604,0.12468827930174564
+30-November.csv,Service Control Manager | System | 7009,Service Control Manager 7009,2,1604,0.12468827930174564
+30-November.csv,Service Control Manager | System | 7023,Service Control Manager 7023,1,1604,0.06234413965087282
+30-November.csv,Service Control Manager | System | 7040,Service Control Manager 7040,20,1604,1.2468827930174564
+30-November.csv,Service Control Manager | System | 7045,Service Control Manager 7045,3,1604,0.18703241895261846
+30-November.csv,VSS | Application | 8224,VSS 8224,5,1604,0.3117206982543641
+30-November.csv,Volsnap | System | 36,Volsnap 36,1,1604,0.06234413965087282
+30-November.csv,Windows Error Reporting | Application | 1001,Windows Error Reporting 1001,34,1604,2.119700748129676

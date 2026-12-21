@@ -1,0 +1,5 @@
+﻿check,failures
+Rows without an exact source and position match,0
+display_time differs from mapping,0
+agent differs from mapping,0
+technique differs from mapping,0

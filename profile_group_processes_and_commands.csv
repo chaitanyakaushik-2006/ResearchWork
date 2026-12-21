@@ -1,0 +1,6 @@
+﻿profile_id,profile_name,program,command_description,process_start_alerts
+S07,APT41,csc.exe,C# compiler invocation,11
+S28,Chimera,netsh.exe,Firewall configuration syntax,2
+S35,Volt Typhoon,net.exe,Identity/account command syntax,1
+S35,Volt Typhoon,whoami.exe,Identity/account command syntax,1
+S36,Threat Group-3390,cmd.exe,Command-shell invocation,1

@@ -1,0 +1,6 @@
+﻿source_file,row_index,index,alert_id,host,time,event,program,command_description,technique,tactic,profile_id,mapping_strength,anchor
+01-03-December.csv,133,wazuh-alerts-4.x-2024.12.01,YaEmgZMBrrvr6pEbpHa5,DESKTOP-FMI6MML,2024-12-01 07:36:42.727339200+00:00,Sysmon 11,powershell.exe,No command field,"[""T1105""]","[""Command and Control""]",S07,SHARED-WEAK,False
+01-03-December.csv,6237,wazuh-alerts-4.x-2024.12.01,Y6EngZMBrrvr6pEbQHb-,DESKTOP-FMI6MML,2024-12-01 07:37:29.701040900+00:00,Sysmon 1,cmd.exe,Registry change syntax,"[""T1059.003""]","[""Execution""]",S07,SHARED-WEAK,False
+01-03-December.csv,6238,wazuh-alerts-4.x-2024.12.01,ZKEngZMBrrvr6pEbQHb-,DESKTOP-FMI6MML,2024-12-01 07:37:29.711085800+00:00,Sysmon 1,reg.exe,Other command syntax,"[""T1027"",""T1112""]","[""Defense Evasion""]",S07,SHARED-WEAK,False
+01-03-December.csv,127,wazuh-alerts-4.x-2024.12.01,ZaEngZMBrrvr6pEbQHb-,DESKTOP-FMI6MML,2024-12-01 07:37:29.723910+00:00,Sysmon 1,netsh.exe,Firewall configuration syntax,"[""T1562.004""]","[""Defense Evasion""]",S28,NARROWED,True
+01-03-December.csv,134,wazuh-alerts-4.x-2024.12.01,aKEngZMBrrvr6pEb5XYP,DESKTOP-FMI6MML,2024-12-01 07:38:12.799225900+00:00,Sysmon 11,powershell.exe,No command field,"[""T1105""]","[""Command and Control""]",S07,SHARED-WEAK,False

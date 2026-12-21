@@ -1,0 +1,15 @@
+﻿source_file,row_index,alert_id,host,provider,channel,event_id,record_id,system_time
+01-03-December.csv,7336,nS2Pg5MBenunWll4LBxK,DESKTOP-FMI6MML,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,11,54611,2024-12-01T18:50:16.158155400Z
+01-03-December.csv,7337,ni2Pg5MBenunWll4LBxK,DESKTOP-FMI6MML,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,11,54611,2024-12-01T18:50:16.158155400Z
+11-16-November.csv,3330,Xvj-G5MB--OMicoFGNeS,DESKTOP-FMI6MML,Windows Error Reporting,Application,1001,1374,2024-11-11T16:10:52.280097700Z
+11-16-November.csv,4405,Xfj-G5MB--OMicoFGNeS,DESKTOP-FMI6MML,Windows Error Reporting,Application,1001,1374,2024-11-11T16:10:52.280097700Z
+12-13-December.csv,2874,nqSxuZMBXkk7zdQZ9t1G,DESKTOP-QGB4EQH,Microsoft-Windows-Security-SPP,Application,16384,2084,2024-12-12T06:44:28.2361681Z
+12-13-December.csv,2875,n6SxuZMBXkk7zdQZ9t1G,DESKTOP-QGB4EQH,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,7,92878,2024-12-12T06:44:28.2245761Z
+12-13-December.csv,3104,O9ycuZMBz-gdRqk6pvgz,DESKTOP-QGB4EQH,Microsoft-Windows-Security-SPP,Application,16384,2084,2024-12-12T06:44:28.2361681Z
+12-13-December.csv,3105,PNycuZMBz-gdRqk6pvgz,DESKTOP-QGB4EQH,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,7,92878,2024-12-12T06:44:28.2245761Z
+13-14-December.csv,6030,f3eBwJMBDhPLohHrR4Dh,DESKTOP-B37GATP,Microsoft-Windows-Security-Auditing,Security,4624,7618,2024-12-13T14:51:50.1136442Z
+13-14-December.csv,9331,gHeBwJMBDhPLohHrR4Dh,DESKTOP-B37GATP,Microsoft-Windows-Security-Auditing,Security,4624,7618,2024-12-13T14:51:50.1136442Z
+23-30-November.csv,1080,PsMIbJMB3MaVz5BBamc8,DESKTOP-QGB4EQH,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,10,25822,2024-11-27T05:11:37.898030700Z
+23-30-November.csv,3303,zcPxZpMB3MaVz5BBRFro,DESKTOP-QGB4EQH,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,11,13044,2024-11-26T05:28:26.488952900Z
+23-30-November.csv,6075,zMPxZpMB3MaVz5BBRFro,DESKTOP-QGB4EQH,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,11,13044,2024-11-26T05:28:26.488952900Z
+23-30-November.csv,6493,P8MIbJMB3MaVz5BBamc8,DESKTOP-QGB4EQH,Microsoft-Windows-Sysmon,Microsoft-Windows-Sysmon/Operational,10,25822,2024-11-27T05:11:37.898030700Z

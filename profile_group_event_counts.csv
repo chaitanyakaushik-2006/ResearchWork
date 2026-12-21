@@ -1,0 +1,25 @@
+﻿profile_id,profile_name,event_key,event,alert_rows,group_total,percent_of_group
+S07,APT41,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,1237,1299,95.22709776751347
+S07,APT41,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,34,1299,2.617397998460354
+S07,APT41,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,11,1299,0.8468052347959969
+S07,APT41,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 10,Sysmon 10,9,1299,0.6928406466512702
+S07,APT41,Microsoft-Windows-Security-Auditing | Security | 4738,Security 4738,5,1299,0.3849114703618168
+S07,APT41,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,2,1299,0.15396458814472672
+S07,APT41,Microsoft-Windows-Security-Auditing | Security | 4722,Security 4722,1,1299,0.07698229407236336
+S28,Chimera,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,78,178,43.82022471910113
+S28,Chimera,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 7,Sysmon 7,58,178,32.58426966292135
+S28,Chimera,Microsoft-Windows-Winlogon | Application | 1002,Microsoft-Windows-Winlogon 1002,29,178,16.292134831460675
+S28,Chimera,Microsoft-Windows-WMI | Application | 5611,Microsoft-Windows-WMI 5611,3,178,1.6853932584269662
+S28,Chimera,.NET Runtime | Application | 1026,.NET Runtime 1026,2,178,1.1235955056179776
+S28,Chimera,Microsoft-Windows-Security-Auditing | Security | 4728,Security 4728,2,178,1.1235955056179776
+S28,Chimera,Microsoft-Windows-Security-Auditing | Security | 4732,Security 4732,2,178,1.1235955056179776
+S28,Chimera,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2,178,1.1235955056179776
+S28,Chimera,Microsoft-Windows-Security-Auditing | Security | 4729,Security 4729,1,178,0.5617977528089888
+S28,Chimera,Microsoft-Windows-Security-Auditing | Security | 4733,Security 4733,1,178,0.5617977528089888
+S35,Volt Typhoon,Microsoft-Windows-Security-Auditing | Security | 4624,Security 4624,2554,2618,97.5553857906799
+S35,Volt Typhoon,Microsoft-Windows-Security-Auditing | Security | 4625,Security 4625,55,2618,2.100840336134454
+S35,Volt Typhoon,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,7,2618,0.26737967914438504
+S35,Volt Typhoon,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,2,2618,0.07639419404125286
+S36,Threat Group-3390,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 3,Sysmon 3,372,374,99.46524064171123
+S36,Threat Group-3390,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 1,Sysmon 1,1,374,0.26737967914438504
+S36,Threat Group-3390,Microsoft-Windows-Sysmon | Microsoft-Windows-Sysmon/Operational | 11,Sysmon 11,1,374,0.26737967914438504
